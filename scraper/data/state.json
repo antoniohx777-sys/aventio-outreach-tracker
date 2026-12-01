@@ -1,6 +1,3727 @@
 {
  "ig_hashtag_cursor": 0,
- "seen": {},
+ "seen": {
+  "yt:uc-0vlkt9ek7oc1gcnhs1jhw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (95)"
+  },
+  "yt:uc-5mc2hxurzlc401xcdvpmg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:uc-av5_zsj06kym9lpy6m0oq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 13"
+  },
+  "yt:uc-bbkfsgcru_0ncffj9_gya": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 34"
+  },
+  "yt:uc-h0lg-dddadldgwclvqqvg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 142"
+  },
+  "yt:uc-i7qfcbgrih_vyhpknnw4w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:uc-olt55v8z4yra9dqwiqg5a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (184)"
+  },
+  "yt:uc-pfjludhmp6cea774ipspa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:uc-qiiozo4cibhmmezytc_2w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:uc-uxg1rktgkrrk6yyknv5dq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 55100"
+  },
+  "yt:uc-ynogrsssxohacdthfyneg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25200"
+  },
+  "yt:uc-zctj6ivziee9gtmtfzq4w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 33"
+  },
+  "yt:uc02tknsedcdbue4-hqfnpuw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "no offer signal"
+  },
+  "yt:uc03oxiemgjcoqluyugd6-0q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 43"
+  },
+  "yt:uc04-hvuvhg4hpmnqx07obyq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 455000"
+  },
+  "yt:uc07jnj8jwt7etkr-amtekbw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 190000"
+  },
+  "yt:uc0b_yf_t5fljsxvvdk47mbq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 325"
+  },
+  "yt:uc0ech_mgisgvphqcyuk0hqa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 19"
+  },
+  "yt:uc0ffikldguiyyeacdfuicsa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (147)"
+  },
+  "yt:uc0gdjurnov-hvdltlcp4ipq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 6"
+  },
+  "yt:uc0ixvzpimia2ipfiulr8www": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:uc0pvthyt0ghv3m_bzyit5pw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 12"
+  },
+  "yt:uc0qplqnomzm2ofcqjwvhfaa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (274)"
+  },
+  "yt:uc0t--n6wtu7se2tannk1sfw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:uc0zwhalqoucbzanrjqsckmq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 54000"
+  },
+  "yt:uc1fncbrn_ji1qb-iedfuwoq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 56"
+  },
+  "yt:uc1gfxxobaic_6epdyjuxkhq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 7"
+  },
+  "yt:uc1nayqdcjkn5bnqkkw9kqmg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 372"
+  },
+  "yt:uc1v-26n5_tuxbefz9ayw8va": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (87)"
+  },
+  "yt:uc28wryx4tczc0r12omwng6q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:uc2c-zhk7lezlpquhwn4ymqq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:uc2f32vgqzpmpaiubzxpveka": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 446"
+  },
+  "yt:uc2i5dxn4qhav1dw55u31jww": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1910000"
+  },
+  "yt:uc2ibyugn4dh_vvzxppvnomg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 205"
+  },
+  "yt:uc2jgm2b00ryfttkjmb1i_ya": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 60"
+  },
+  "yt:uc2k3gzi1-bg7f7rxtzrcj1a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 34600"
+  },
+  "yt:uc2p6gdjbek62buny3bs_qjq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 116"
+  },
+  "yt:uc2pwulynr6pc_pjsr09ebna": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 98"
+  },
+  "yt:uc2sihf108s02f0qlb2a88eq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4280000"
+  },
+  "yt:uc2tjee2bxics0tpw311cuzw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (683)"
+  },
+  "yt:uc2ycghoihkl56ffw2ljig3q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (515)"
+  },
+  "yt:uc2zdazeihqvlsusnx3et8gq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 161000"
+  },
+  "yt:uc3iwrfg724qw71sqh4apidg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:uc3kt_cvnjmz_d_qfed3vs5a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1653)"
+  },
+  "yt:uc3pmc45od8z8djozya1mfcw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:uc3rciqd2nfuipb-kchyclhw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (417)"
+  },
+  "yt:uc3xp5xio58lccrzdd0ocvta": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 10"
+  },
+  "yt:uc3yscofxyto6lvyhqeeqcla": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 177"
+  },
+  "yt:uc487_wskduytpo8bjtyx2dq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 21"
+  },
+  "yt:uc4e9r5obalwsyvriapomi_g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 105000"
+  },
+  "yt:uc4g8sp5uyyp9uvfbqo1ubdw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 26"
+  },
+  "yt:uc4hdqdgwveziqp19iwqzeea": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 60600"
+  },
+  "yt:uc4hpsasxz7kcpjaub_jd0pq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1790)"
+  },
+  "yt:uc4ij1qet-ro3azifl_clbjg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 153"
+  },
+  "yt:uc4lgpblhiefhoec45z5_sda": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 758"
+  },
+  "yt:uc4mpbf1gd3wzq3uevsmspca": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 783"
+  },
+  "yt:uc4nqfzppwbf_foootyiohnw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 16"
+  },
+  "yt:uc4rg_i7rnhoy97qazcl3vbq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25"
+  },
+  "yt:uc4vfgxaw9lwx6e-afndur0a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (277)"
+  },
+  "yt:uc4wu_zfm12rewfl_jy4mirq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 60"
+  },
+  "yt:uc4yetjomkmvi-f9hxwdc7iq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 106000"
+  },
+  "yt:uc4ymt6nvvnnj6qbifb4egqa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:uc50ikjrnzhf9dz7k4u-hooq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (53)"
+  },
+  "yt:uc53vvfdltgtacvrbusr1u7q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 300000"
+  },
+  "yt:uc56u35gckxmzx_hx1bw1teg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 30"
+  },
+  "yt:uc57u7uryx0-xgerl725-rnq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 41"
+  },
+  "yt:uc5czg2qwfvb7rtkmg3ahdaa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:uc5fjb_ckex2y4fygrfnlabq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 28"
+  },
+  "yt:uc5gvlketbjp7fvyghsoqfqq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:uc5qialjatm7laidrdgfu1ya": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (298)"
+  },
+  "yt:uc5vc3swhgzjf03jfnj_rxkw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (538)"
+  },
+  "yt:uc5xamqjh4ldl4x5kxougcuq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 248000"
+  },
+  "yt:uc5xbvfhvy36yh5uqe2at_wa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (645)"
+  },
+  "yt:uc5xdds_nw5uw9qvnys0cveg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 467"
+  },
+  "yt:uc61atsw0kcxeai_t0kuweag": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 62"
+  },
+  "yt:uc68htumugyn8_yuryss77mq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 46"
+  },
+  "yt:uc68mochgjc8hwq_jjoejdvq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 777"
+  },
+  "yt:uc6bsbolokb9xslinhopoxhg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 299"
+  },
+  "yt:uc6mhvtdlp-2ajf6wtm95orq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:uc6qghts4nei_4tcaykdz7gg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 7"
+  },
+  "yt:uc6qslorod5z1bxuuv2zcfbq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (762)"
+  },
+  "yt:uc6rk-r3rjg0rnngyyake55a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:uc6t-k55xcdz0etsh7as1fww": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:uc710fj-ycx7wzkkaga0911g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 9"
+  },
+  "yt:uc71glo3e2i0qz70-7xut-sg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 270"
+  },
+  "yt:uc73-jehnrvw7cu7iqlgjm8q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (281)"
+  },
+  "yt:uc77serkoccnhu_cui27qhcw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:uc78hqugdhmhkhtyuqbyihua": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 845"
+  },
+  "yt:uc78nsunojeqpegpjbeosngg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:uc7a6lxrpd-ih4y_unums1pq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 222"
+  },
+  "yt:uc7ifk3ef-i6be0trsjmdnmw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "no offer signal"
+  },
+  "yt:uc7ntwz3mlo755sqdl6obh_g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 6"
+  },
+  "yt:uc7oweklfaghfltpzxivaing": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 253"
+  },
+  "yt:uc7pn3wsud4io32x1obgnctw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:uc7py2s6eqa0tosyow-ttuhw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 189000"
+  },
+  "yt:uc7qcgy6rnkndsnoujqui73g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 109000"
+  },
+  "yt:uc7qg1alqvf9uslryekzgzug": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 501"
+  },
+  "yt:uc82b2wimd5nifrvpibwu2gg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25500"
+  },
+  "yt:uc8cqbznlnbgbaga7fd3s1vg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 21"
+  },
+  "yt:uc8dr9y2pegka6tms89oldcq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (265)"
+  },
+  "yt:uc8eqpngfn7hjfdactjyotcg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 739"
+  },
+  "yt:uc8f6hkiez9tpftyxwp3mbrq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 187"
+  },
+  "yt:uc8igtcrjt4iguolwbio7ipg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 237"
+  },
+  "yt:uc8jdqotphddrcsdmcfdjjew": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (197)"
+  },
+  "yt:uc8lhbxwimm188nwbhy-i9qq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (205)"
+  },
+  "yt:uc8rssjycllkzvo_8e5ahbva": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 6"
+  },
+  "yt:uc8tnmszcecvn_9ygcf4v68w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 238000"
+  },
+  "yt:uc8ypy3eir6wtef4bcjovf9w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 11"
+  },
+  "yt:uc9-uzt8l6lazukuuez6vf6w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 254000"
+  },
+  "yt:uc915bhkrpne__jsvv3goyza": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1530)"
+  },
+  "yt:uc91mqk2ydn5hwrrw2ucm0-q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 36100"
+  },
+  "yt:uc91qlq7-ajzvzh2ahw0617a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 118"
+  },
+  "yt:uc92t5w0nyx8prdwzf_auipg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 64800"
+  },
+  "yt:uc94tbd1-dtwam_b2wssaoqg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 414"
+  },
+  "yt:uc94xchnguzrqtgy72liwxvq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:uc95g0idm2wuk9u81id-yg_w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:uc9cadkgnhfstpze8eqxbd5w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 15"
+  },
+  "yt:uc9cgnf8uwxav1tv8fngjnbg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 76"
+  },
+  "yt:uc9dierbzlotuabkgi1avthq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1190)"
+  },
+  "yt:uc9emneip1axryftholk2iuw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (248)"
+  },
+  "yt:uc9etpdegy4ua2snluez_xra": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 18"
+  },
+  "yt:uc9hplo66w_sxh6mdwbp4ckq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:uc9iacls7b8tebcicypeculg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (53)"
+  },
+  "yt:uc9lr-vxyr9-pf4lkxfkg6tg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 156"
+  },
+  "yt:uc9madnx_prng1jcglyrmk2w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 89"
+  },
+  "yt:uc9qgjxw7fl6kgxkqtqpptea": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 59"
+  },
+  "yt:uc9qn1brs9phaiqnghrdbkyg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (79)"
+  },
+  "yt:uc9tlmu8vckq48pvemiruaga": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 497"
+  },
+  "yt:uc9xs4flutrcm6zzl_glqbka": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 534"
+  },
+  "yt:uc9xumiqzp5155zgszwcoxla": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:uc9ymysadf60vjsfidpzucna": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 18"
+  },
+  "yt:uc_3s8oehse0p06tbpma2ubw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (818)"
+  },
+  "yt:uc_6anqkpekgl9azddan-qyq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 242000"
+  },
+  "yt:uc_6m78ehhmkvzrolwi6bucg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:uc_bzhj9wz6ntwe7auhb2qyq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "not English"
+  },
+  "yt:uc_cv9tu0-7ixqxn2yvg3mbq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (125)"
+  },
+  "yt:uc_deepy9obu6i6sirzpinba": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 172"
+  },
+  "yt:uc_e8vzsfd3114ibz07s86wg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (822)"
+  },
+  "yt:uc_emtbamgyxi6omtmxsaxzw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 10"
+  },
+  "yt:uc_ent7fripor4k1oxgzogdw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 74"
+  },
+  "yt:uc_f5jz7tiygpbyuvd7uomia": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 42200"
+  },
+  "yt:uc_fjlunkxwfj8jymfup4o2g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1156)"
+  },
+  "yt:uc_hnufbdglcewly-ppjkegq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:uc_ldc-mg7o9kllwu4tdoz0q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2650000"
+  },
+  "yt:uc_n2ixuvbvsq4zhig-fs4jw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 9"
+  },
+  "yt:uc_nleg2qim4iseth3i82naw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 91"
+  },
+  "yt:uc_pvnju1l2rv8slrloa5ujg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 12"
+  },
+  "yt:uc_r4xr_hi14c05rry4j7a9w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (189)"
+  },
+  "yt:uc_tor4epspxltzsoc__izlq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 24"
+  },
+  "yt:uc_u0zffdkohfgseap5fmtta": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 7"
+  },
+  "yt:uc_yjooav2fxkqlszqvzmmuq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 300"
+  },
+  "yt:uca_7bbz2yhon1y-ufirh8oq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 30"
+  },
+  "yt:ucaasrytuioxhk_ierl0ft4q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 161000"
+  },
+  "yt:ucacpv-i9vcurldo3bi92llq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 516"
+  },
+  "yt:ucadmxnf6kxac47ct7h0d6ua": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 6"
+  },
+  "yt:ucaiadqtiuxmobbzmhgk_ayq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 241000"
+  },
+  "yt:ucaicdhirdq28hsud_ujxw9q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "no offer signal"
+  },
+  "yt:ucajtyuavfvqvbhi6myzpomg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:ucakpvbpgebog2am3wovpwrq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 41"
+  },
+  "yt:ucaln8cncsisvvll7nhsabea": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 158000"
+  },
+  "yt:ucanlcylus2lbtjrm8aw2bug": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 21"
+  },
+  "yt:ucann4opip8yrugh5a9wwgzq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucar0k4mcbgtnwbo_fttkxla": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 40500"
+  },
+  "yt:ucav6gquscvpnywmwqxkjxzq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 108000"
+  },
+  "yt:ucavfsfapmbiaqzov22xu5ow": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 682"
+  },
+  "yt:ucavmml81cdah_jq_pg0dbca": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (329)"
+  },
+  "yt:ucawjahuxrl2_tootc4hhqtg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "no offer signal"
+  },
+  "yt:ucazksie0l92h9ltqlos2xya": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 28800"
+  },
+  "yt:ucb49ge69qhxjdnod6ylnnba": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 118000"
+  },
+  "yt:ucb7ow_fdjz4zuwh4pel1tda": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 51400"
+  },
+  "yt:ucb9jqc0bhbyy5ipxtd2rbyg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (364)"
+  },
+  "yt:ucbajmhrspxtixquu9heoi6w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (396)"
+  },
+  "yt:ucbasfcijbphqip20bhwj_jg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:ucbctx7th2yodlswlobfcodg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25"
+  },
+  "yt:ucbdugq4g8oyf5igjnriylzg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 21800"
+  },
+  "yt:ucbgkx6jsy-iw_dzd2o4wwjq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucbguojtvcb50ailefm0e1hw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25"
+  },
+  "yt:ucbizzu6xwq6irvci5_3rlgg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 473"
+  },
+  "yt:ucbkvf2ewgshfomw04okafcw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1080000"
+  },
+  "yt:ucbng19e3ypt3otmy7uffu7a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 957000"
+  },
+  "yt:ucboblp-k-lnfj2y-yhd33ea": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 40"
+  },
+  "yt:ucbogieqm6brzvgy1yypq9sq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (249)"
+  },
+  "yt:ucbpa8w-bsh1xhatlhlak_zg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 28800"
+  },
+  "yt:ucbpmq66wyvta-ac4xkid8rw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 572"
+  },
+  "yt:ucbqzwp80cr4gmy_zhlpksoa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1416)"
+  },
+  "yt:ucbukmhcikgtsfedcckn-jaa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:ucbzclogfa3cxc5vq4cmwynq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucc-pzbm63falamlllt7r0ug": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 661000"
+  },
+  "yt:ucc-xp5y5zljj02b_rhndm2a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 186000"
+  },
+  "yt:ucc07t7lz-6kkitpguujmxwg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 39000"
+  },
+  "yt:ucc3jqoas2ume3cb9z1-xmxa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:ucc3mshfjfzrgvtyq79umx2a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (936)"
+  },
+  "yt:ucc3unhe95zoovganljnvung": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 7"
+  },
+  "yt:ucc9uctm4lsehcjd-khll75g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (583)"
+  },
+  "yt:ucc_c9zzqgmldlndiwvpjntw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 72"
+  },
+  "yt:ucca9k3bqi5yilq5cz3o1qzg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 24200"
+  },
+  "yt:uccaiuychj2oratsuccnvaag": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "no offer signal"
+  },
+  "yt:uccan3j0vrvcohbgm4hfd5og": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 113"
+  },
+  "yt:ucccrc_5yphgjhkrizwlv4ma": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucccvcqe-bfebhm5nlgp0p-q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 144000"
+  },
+  "yt:uccd9dj8ofankavt95dbbrhw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 391"
+  },
+  "yt:ucceug-gkhp4tsp0udvzylra": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 167"
+  },
+  "yt:uccil_6nwf9odjbkqj9kdkqg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (407)"
+  },
+  "yt:uccj83ivlwjvcb9ociplxgdq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (15)"
+  },
+  "yt:ucck3ec6fpadhi1ok11uy11q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 28"
+  },
+  "yt:ucckxxunxgdhevbcs-gfvjdw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 68"
+  },
+  "yt:uccl7lhzfut8n7gkqdfuxjoq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 622"
+  },
+  "yt:ucclbuaqcfuffh8xbflrp9pq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (107)"
+  },
+  "yt:uccmtbgnr6vbgjpzakv1ytrg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (167)"
+  },
+  "yt:uccnd3jssmfmxrxrqafnc0_a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1369)"
+  },
+  "yt:uccnf8uo5xfnpf4vgg3w3naa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 148000"
+  },
+  "yt:uccoaxr6tggquhlaqxqfrorg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 543"
+  },
+  "yt:uccokahsvasovirnlyogynlq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (451)"
+  },
+  "yt:ucctvrfzfvps_xppymnxjwmw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:uccv5l7ugwvmxfsab2mujqlw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 36"
+  },
+  "yt:uccwjgctklodka-cc08e9tig": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 657"
+  },
+  "yt:uccx9uuefxlvzn54gmqlmb0a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 234"
+  },
+  "yt:ucd-axehxs8bxk6fyd38f0sa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (321)"
+  },
+  "yt:ucd0dviwmluwhmqae7qwnjxa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 33"
+  },
+  "yt:ucd0qvl_o1skfjy2fewlhetw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 214"
+  },
+  "yt:ucd2_bv5hyjhk9jaqdtnwjhg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 9"
+  },
+  "yt:ucd486v-esuddnzmylq7pela": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucd7xznn0rdkwiqapvg6rdla": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:ucdaa_b9m-0douzhxy1duprq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25"
+  },
+  "yt:ucdapyhr4s7rnjiaz7ug7duw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (145)"
+  },
+  "yt:ucdbzr7mp7mwiodoc5_th3cw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:ucdc-2y0msmytoqbcqlnhx0a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 64"
+  },
+  "yt:ucdc2_jlyljct4mdoe8lcy_g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 38"
+  },
+  "yt:ucdc4ghzo8aupngmv1u5rvcw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25"
+  },
+  "yt:ucdckbuuz7x4m4kma3oy_lsa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 21700"
+  },
+  "yt:ucdd_u369e39hvlknebvcsja": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1409)"
+  },
+  "yt:ucdddnstjpxm4cinnjadb3_q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 160"
+  },
+  "yt:ucdmql5cajvknwcxbig8hjmg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 28"
+  },
+  "yt:ucdosbv8qcwsuaiin2tjxsvg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 289"
+  },
+  "yt:ucdp-hhjgbrlmwiq07q7al3a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 193"
+  },
+  "yt:ucdvbiccqske96wa2xk-z2ig": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 26"
+  },
+  "yt:ucdwdy2uvqt8ywacbqb_yozg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:ucdwtyrsewsd_skxp08uoksw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25"
+  },
+  "yt:ucdxni_sw7ekw1xwvcpg8-5a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (228)"
+  },
+  "yt:ucdzq2ar8xndvd0gctmccnqg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 42"
+  },
+  "yt:uce-c7_ougf76q8m7kk6mcmq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 93"
+  },
+  "yt:uce-rc38yocmzevan5uxrryg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 87"
+  },
+  "yt:uce-xwqxcdupnnumgqwn3yhw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 97"
+  },
+  "yt:uce0iw2eqg3zelvfhujeantw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 558"
+  },
+  "yt:uce1zohnomuv6l040g7jxgyw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 154"
+  },
+  "yt:uce77blonhxl4vjkm62yq0fw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 20"
+  },
+  "yt:uce_onk4fqvf2u6rsnlfoava": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "no offer signal"
+  },
+  "yt:ucea83gvxhypdnnzvq1zn4iw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 20100"
+  },
+  "yt:uceboohgggz31axg07nlmnpq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 120"
+  },
+  "yt:ucehfnmct7unmg6mtuq0rczg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 17"
+  },
+  "yt:uceip0hruecx_iw2ydcq6jig": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucejc64znukjihe5nmb5bt6g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 54"
+  },
+  "yt:ucembzel2ycnd1ydjgw3spyw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:ucen8kz5uw57-jtglc7eaujg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:uceo2mnlhu_xyuit3vii7dlg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 18"
+  },
+  "yt:ucepbvrkt4vzbxctyvexxd7w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 623000"
+  },
+  "yt:uceqhjxwmef1en_hhjrmvh5a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 264"
+  },
+  "yt:ucere1zh5xqv3hceqej0uzqw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 17"
+  },
+  "yt:uceug9uhllcw9zdbu_1hmvrg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 852000"
+  },
+  "yt:uceuy8iufmtm2fngpr_h_bra": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 14"
+  },
+  "yt:ucevdj9ilpglnodgzeocx_mg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 36"
+  },
+  "yt:uceym0r49d2cw-4z-tarwf4q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 723"
+  },
+  "yt:ucezbj4wsibs-pv-nabsjqda": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 205"
+  },
+  "yt:ucf6aehvpb0sqqjtp-tbiola": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucf7yg3qnndsnzt6437ppilq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 83"
+  },
+  "yt:ucf_taulty98zdx1i67ktojq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 966"
+  },
+  "yt:ucfegynfv4t075rh5wowawdw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 181000"
+  },
+  "yt:ucffkytuugdyxxeiicnr27-a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 22"
+  },
+  "yt:ucfgql_v9rvoo1paksdyhpqa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucfh3ti_guntqcfx8cvtmmfw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 108"
+  },
+  "yt:ucfhtcxdokmfo4zyxdcmdrta": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (170)"
+  },
+  "yt:ucfj-vac2a12k4nh9eh3caxa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 17"
+  },
+  "yt:ucfjmse_0i9wmucafkgq3imw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 593"
+  },
+  "yt:ucfjxlzawx4xolf2hpnuxlkq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 105000"
+  },
+  "yt:ucfksi_vjue3b2bwzbtg3obw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 13"
+  },
+  "yt:ucfpbnqasqwrlkdia8lgioka": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (97)"
+  },
+  "yt:ucfpxdzvd_e9fohn9k64lsoa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 58"
+  },
+  "yt:ucfqzztbq7jcsut7kcsq92nq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 9"
+  },
+  "yt:ucfu84ybscryclaeoipah6ug": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucfuqe5e1r_wlknayw81shjg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 28"
+  },
+  "yt:ucfvfik3yjrl5h35pdgadvya": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 188"
+  },
+  "yt:ucfvvywyygusw_rni1n-evsa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucfwxdzij8gmff8xnqntx-fw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 798"
+  },
+  "yt:ucg2abqjrzmdb7p_6zlrujrg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (14)"
+  },
+  "yt:ucg4typt1rc_pzhovqnl60kq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (226)"
+  },
+  "yt:ucg7kkodymjyamxkdvwqovma": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 927"
+  },
+  "yt:ucgbymgopeq9fy-_1t4fidmg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (310)"
+  },
+  "yt:ucgcgpxo0bu1680kexw5qzta": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:ucgcqdyfsajm2c2qj1bxlbbw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 15"
+  },
+  "yt:ucgcqtoy8vbctx5oqepjcbig": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25"
+  },
+  "yt:ucgcsgksrwbg2wz4dw9bwq8a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (276)"
+  },
+  "yt:ucge-eazu2wcxwhmzfgejsba": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 178"
+  },
+  "yt:ucgeetct-cxdxcfymmi0ybyw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 12"
+  },
+  "yt:ucggz1vpylxqqiadny4lpjia": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 147"
+  },
+  "yt:ucghbuxjdceiixndkr0huzna": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1790000"
+  },
+  "yt:ucghq2vkkgulyj8lsj-3v89g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 404"
+  },
+  "yt:ucgjlpuadz8thqmmqdxptf_g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1023)"
+  },
+  "yt:ucgke6l5fixmibfsiolikrba": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 52"
+  },
+  "yt:ucgn0al3wvuupln3opucedja": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 119"
+  },
+  "yt:ucgoavnj1ojze9utgttskcew": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 14"
+  },
+  "yt:ucgpd7q3db1amuajd1ozrlwg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1504)"
+  },
+  "yt:ucgpruvmv9yg-9nlvby6tlyq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 771"
+  },
+  "yt:ucgqo-20qzpg7v5m4phm480a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (294)"
+  },
+  "yt:ucgqwxprvp7ev-v7z2r6uooa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucgrekwktv9w2iyzubqqwk_g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 190000"
+  },
+  "yt:ucgwi7q0sbcovf5ji1kzqf8a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (907)"
+  },
+  "yt:ucgz_f0qqwgpn-scdaqw91ya": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:ucgzj0ul6goj_vhdak-rblaq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (84)"
+  },
+  "yt:uch47w5vhzjjyfdixdqoiwbw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 45"
+  },
+  "yt:uch94too1xa0eh9hzbwxybdg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 21"
+  },
+  "yt:uch_bglcdr0uum0dlko4qcba": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:uchajydrxhj6sscqocvakdjq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 19"
+  },
+  "yt:uchbdxmea2o0bhjq-bwg7yag": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (76)"
+  },
+  "yt:uchbokfprthicynvzyq4lx5w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (922)"
+  },
+  "yt:uchd3r-0r6ihcinyesaiuilw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 79900"
+  },
+  "yt:uchd4qpg7lqg6sjsjnbgpj_q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 48"
+  },
+  "yt:uchdalkrvrjeamfuvwx5wijw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (84)"
+  },
+  "yt:uchg_qep6ehv9sf6impvko8w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "not English"
+  },
+  "yt:uchgaswt-s1ncqz5fdaqb-yq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (352)"
+  },
+  "yt:uchhpixpqv4wtfjpt5e_8cja": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (19)"
+  },
+  "yt:uchiji6azx9xflzwbg98p6ta": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 216000"
+  },
+  "yt:uchj5znb5bknnsvqahniis3q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 31100"
+  },
+  "yt:uchjtocpfj3-hi-6xfmcbfpa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 17"
+  },
+  "yt:uchkyc6i6gpknd-_g_kv7luw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (36)"
+  },
+  "yt:uchl23ikplkjq-9srm-bjaoa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 27600"
+  },
+  "yt:uchldygqtnxuiso4b2mwvoww": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 154000"
+  },
+  "yt:uchnokhyaudd2sq9gckwthsa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 84"
+  },
+  "yt:uchon03ei2j4zuket5bcmh5g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (40)"
+  },
+  "yt:uchoz2k5ix4ddxntnsidt2eg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 813000"
+  },
+  "yt:uchqyt-wkgi25hqtczcwygfa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (829)"
+  },
+  "yt:uchty27vakk8iofglwcajcgw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (241)"
+  },
+  "yt:uchv21ybso4ywmr93sfzff-a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 365"
+  },
+  "yt:uchw077aooehmc_xy7wuidka": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (367)"
+  },
+  "yt:uci-8x0rlhsuwt0f4hqoqytq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 53"
+  },
+  "yt:uci-tusap06crutan3jpat0a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:uci2gfwjwj1fj-arxnahuhpa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucia4ekgcl45zzveambay8sw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 247"
+  },
+  "yt:ucibitpmtac_9-8kmg2swzrw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucibntril36qofofrot8bq-a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 31"
+  },
+  "yt:ucibomafb6phhjmfys6_qcgw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 384"
+  },
+  "yt:uciej0sojap4gvoahshlw80q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 683"
+  },
+  "yt:ucifhsgzve8ssfbo8jpwdssa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 44"
+  },
+  "yt:ucifj-a8btnbijfk02dkfddw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 526"
+  },
+  "yt:ucigeotouzxzcqgxrkfvp0nw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 20"
+  },
+  "yt:ucihdf0qxzexaaplwk7mwhew": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 36"
+  },
+  "yt:ucihk-4wdrt49dcv3-xlcfmg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 62"
+  },
+  "yt:ucihv4gvsppsfsntzky3n_kg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 6"
+  },
+  "yt:ucim4bdeimwlo8zpnemb-h1w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:ucimcfubnvuzjow5bim0gqza": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (465)"
+  },
+  "yt:ucimupnpiwz51zbjac16xi8q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucimuq0pf50nqspgmp-hunna": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (89)"
+  },
+  "yt:ucinoa3ckndulewyxn6bw5hq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (122)"
+  },
+  "yt:ucinsoaji9syt31v5ycwqf4a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 23400"
+  },
+  "yt:uciqkcwxoyl6m9fgl2o2hmha": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (73)"
+  },
+  "yt:uciqwglsnynuctmgkiapcnsa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:ucisbsed5lbjop-go5abfdww": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucit8n3x9dtznrcy8raamuzg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (19)"
+  },
+  "yt:uciudpqezjxg5ymbnhwbgaiq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:uciuvicsylwftygbhrz5t2yw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (43)"
+  },
+  "yt:ucixaqybw29untd4wvld0qjq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (94)"
+  },
+  "yt:uciy-wq-o5qw1lkmwfqiqsfg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 67"
+  },
+  "yt:uciyp-esov0fp08q_xxp_spa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 32900"
+  },
+  "yt:ucizn4fjrzo_xquyirwplhhw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 83"
+  },
+  "yt:ucj3addneb00p7zlegydvkjw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 28"
+  },
+  "yt:ucj3y31krsq64chondkfpw-q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 55100"
+  },
+  "yt:ucj50n6v-px22ryxmjug2giw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 44100"
+  },
+  "yt:ucja3aoi9gzjgcqjcirxt10a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 78"
+  },
+  "yt:ucjdkfobkjil_bonca0uh1ra": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 13"
+  },
+  "yt:ucjejrna-n1z45divqgm9rfq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 291"
+  },
+  "yt:ucjf7_gbggrbdmjgg1uvia8g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucjghvoczdjf1g7bgicv7fwg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 88"
+  },
+  "yt:ucjhoanwidzzdwgizo16ghwq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucjidbyljtyuiubjkrmw3ivw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (105)"
+  },
+  "yt:ucjrafj39rplnifssseduqoq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1340000"
+  },
+  "yt:ucjsilba0rsbbo7_zbc8b6ig": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 132000"
+  },
+  "yt:ucjtjfzyf0cnp2iklkan2t4g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (418)"
+  },
+  "yt:ucjulcv2vtjektk3bu44fn9g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (571)"
+  },
+  "yt:ucjvck6kohjhkzkimoifz1mg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 489"
+  },
+  "yt:ucjwexvhhv81sb0gj4d87uea": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 313"
+  },
+  "yt:ucjyekyebpaabz2is1fg41oa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 202"
+  },
+  "yt:uck0jhj2wiyvjdakez-mwvgg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (128)"
+  },
+  "yt:uck28dcqubin-2ifgcigilxa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:uck4nyyulylz32bmw7ddc8kw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 224"
+  },
+  "yt:uck6ikb40sckap-ksgqxkznw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 13"
+  },
+  "yt:uck7vvn3wafcz_40krp-7gzg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (90)"
+  },
+  "yt:uck8peiyfqdlbkqpf5_tzp4g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 895"
+  },
+  "yt:uckailxumtvjbzild7zc783g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "not English"
+  },
+  "yt:uckbl1xvsn3lzxiigsraqtjq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (493)"
+  },
+  "yt:ucke3cfwthgiu2s32nzlyglg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 32"
+  },
+  "yt:uckfmbettl3zd-z3cnfupd9g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 660"
+  },
+  "yt:uckfrg0kg6aif840ee6r7eqw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (49)"
+  },
+  "yt:ucki8my-980b20gsvgochf4a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 113"
+  },
+  "yt:uckiwnyql7tuxbff-llkroig": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:uckj4ydaivhjku2xuhadycfw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 501"
+  },
+  "yt:ucklfej9e51qmpcnbpuqzitw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:ucklo_p-ftbw6twjujff7dua": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 11"
+  },
+  "yt:ucklslwlc2x3w0uekllwu7ja": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 51400"
+  },
+  "yt:uckmdlviqpgs8vifwqgbjuca": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 188"
+  },
+  "yt:ucknavvwvudz6aqbgjgp772g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 767"
+  },
+  "yt:uckpaumdefgqvd5dm-pqy3bg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:uckpjr7jm1j1zijf0z9jhzkg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 987"
+  },
+  "yt:uckrmrzbjhcgs8u6fbe6w7gw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 371"
+  },
+  "yt:uckuojw-3xc4zet5w8xoloxg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 11"
+  },
+  "yt:uckvc84_-9q6srpys_1jufpa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 412"
+  },
+  "yt:uckxhr96frnrbdsgcm584dtw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1046)"
+  },
+  "yt:uckxwwqbqzykta01gkyqdmha": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1110000"
+  },
+  "yt:uckynakdebjsij2dsjibwmxq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 68"
+  },
+  "yt:uckzui9vzbplcpuewvmxijdw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 923"
+  },
+  "yt:ucl0zjl6uwr1_wfmyayr7dfa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucl1e0xijib0zd2tsbm3ocyq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 43"
+  },
+  "yt:ucl6jk6fd28m64yjckc4gq_q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:ucl6myep4co56djs6w8ikzzq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 421"
+  },
+  "yt:ucl88wfagee5_cnzkjs2blga": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 229000"
+  },
+  "yt:ucl8ityq5m-hqavftcc1vhwq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "negative keyword ['prop firm']"
+  },
+  "yt:ucl9urifa1pqxj3gd-umn80q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (49)"
+  },
+  "yt:ucl_fkilmmrbffyy4svhxhxg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 12"
+  },
+  "yt:ucl_qmbphqb-8xyiow7if5-g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:uclay8qxvcqjj36vsyeg2-eq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 67"
+  },
+  "yt:uclcymeww267dacwktd_zh8w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (228)"
+  },
+  "yt:uclekmfyefwskpm5p45euwsw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:uclfwoqqp2qu6o7m0demlu3a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (35)"
+  },
+  "yt:uclhfxzea2xe_e9yukbzyq1w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:ucliofswbqa3g7akbozcplfg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:ucljpidd7fo-axgg1pm6pwnw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 11"
+  },
+  "yt:ucljpuszagwiaofrxckmsnyw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 545"
+  },
+  "yt:ucll9fl5zjfy0k85j_537nha": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 23"
+  },
+  "yt:uclmx5kt0pl3p3kwzbeqwojg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 79800"
+  },
+  "yt:uclnznunptxelrbaarkvdqna": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:uclxlcpcuvoqt6e61qxg_wyg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 60600"
+  },
+  "yt:ucm9vgglajcjoh-lr4vdre4g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 810"
+  },
+  "yt:ucm_4np-h3vxsjm8h9cn2kcw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 28"
+  },
+  "yt:ucm_hww9t6nj6zydev7kui1g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (83)"
+  },
+  "yt:ucmdtj4iqufvhpnxdckau8ew": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 139000"
+  },
+  "yt:ucmg2t7bouswnko4zmxp5dhw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 14"
+  },
+  "yt:ucmgq2qsk53ozxmg7zogue6q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (184)"
+  },
+  "yt:ucmgxdq0ykkqcmbqmvigy-bq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 9"
+  },
+  "yt:ucmhavkrftv0pa-nbtafa_iq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1791)"
+  },
+  "yt:ucmibtoajchrksby5v8dlpya": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25900"
+  },
+  "yt:ucminwx43uddhzwac2hvjx5w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 255"
+  },
+  "yt:ucmipxlwl13ybdpk3ntz6c5w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 166"
+  },
+  "yt:ucmizl2ngank8pjix2ythchw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 136000"
+  },
+  "yt:ucmjs5csv-dfuhqcswqrz4kw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:ucmju-nwzfwtmzbjecyxqt7q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 128"
+  },
+  "yt:ucmkrhqo7kqllvapplvb2nda": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (319)"
+  },
+  "yt:ucmlvmr9xhprw_ni_grwd_rq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 71"
+  },
+  "yt:ucmncwcjhpa91zycqujn-cmw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucmph5fk6akni-ufowg-e47a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 867"
+  },
+  "yt:ucmsd0txze18m7bildvervra": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 6"
+  },
+  "yt:ucmyjn1qvvayhw2xh0y9l61w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucmzegq29tetwa3o3xtk-dxa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 15"
+  },
+  "yt:ucn0_nobgqlwe6lkked6ch3w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 19"
+  },
+  "yt:ucn0j3vs3s86htjtmibdfchg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (201)"
+  },
+  "yt:ucn1ofhefm-xjkipw7ahevjq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (538)"
+  },
+  "yt:ucn4zms4h9ka7swjshxce0bq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:ucn6exdtfklgqvv2xdroaama": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 994"
+  },
+  "yt:ucn_gqzwij74eamnyurwfjnw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 54"
+  },
+  "yt:ucn_j_bzhfpbtttadxugab7w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 368000"
+  },
+  "yt:ucnc6ldpwhm3l101wfmd5egw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucnce0eoe1t2cxsh7rgzyhog": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (201)"
+  },
+  "yt:ucndyrsb5_xyomqtegchx8hw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (22)"
+  },
+  "yt:ucnfrraxy0ef9xylxnt8qaqq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 17"
+  },
+  "yt:ucnfszokd8krjbheoy4mvgpg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 30"
+  },
+  "yt:ucnhe51swgrdf5zn_e0fohzg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "no offer signal"
+  },
+  "yt:ucnjmlbdmbsehgwqs7zystcw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 677"
+  },
+  "yt:ucnjmzfztj97wlbziwbuen-g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 284"
+  },
+  "yt:ucnkxgbsazc_8t-xjtpomnwg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 72"
+  },
+  "yt:ucnopvqrkqqm8ho_iyfvzfdw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucnqj3xol7hqdnkpgowuauog": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (194)"
+  },
+  "yt:ucnr_tbcl8y36mk50a9iqzca": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucnrj5ibjr4lm8igetm27hcq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (212)"
+  },
+  "yt:ucns0tjp-ne0eyeymvsof5og": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 260"
+  },
+  "yt:ucnshmonp3mnolgxplj5lh9a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucnu_l0exzwo2l3ptonb3fia": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 34400"
+  },
+  "yt:ucnuu4q4xlkyqahq3-zwhikw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 147000"
+  },
+  "yt:ucnv6nu16olopkkrnrefc-xg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 170000"
+  },
+  "yt:ucnxi0wmcitkcn1tbdakusjg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 49"
+  },
+  "yt:uco-5zejswzsw4n5pxaee5ca": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 15"
+  },
+  "yt:uco8wbtcbglaqghio6wspjkg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (924)"
+  },
+  "yt:ucoacst15ospaplntm-1j0zq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 34"
+  },
+  "yt:ucobbkathgp42n5vrq5jzffq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucocg9bn8ujq8fabv6sipxla": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 39"
+  },
+  "yt:ucod7vr_hytpjm2bxgvprd_g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 68"
+  },
+  "yt:ucoejczmbccbdqeesvf62psg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25100"
+  },
+  "yt:ucoejgpp6-2bnmngjb2cx8uw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucoj64uspt11xgbawupxxqyq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 65000"
+  },
+  "yt:ucok72fg1oordwohpvegbxqw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (819)"
+  },
+  "yt:ucokwspz8swids1qhteyo4-a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (116)"
+  },
+  "yt:ucomuotjxjkllehsebbplyyw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 197"
+  },
+  "yt:uconpl7anr_pol37gny8pgba": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 11"
+  },
+  "yt:ucoovazj8ettqnk_tdpsvocg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (159)"
+  },
+  "yt:ucopgbxxxixwnhz-2hvhjvqa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (2)"
+  },
+  "yt:ucopsumk090suav7zwado_vw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:ucoq97gfr9klyj3ca0fs9u0g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 75200"
+  },
+  "yt:ucoqfnwxdxhqw6hotosjbp4w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 80600"
+  },
+  "yt:ucorwt1kqd_78n6vstaixf5w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:ucoszmgkvuclv47wvan2qmuw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 338"
+  },
+  "yt:ucotcf6ppszaeoeqs-rn-stw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 40"
+  },
+  "yt:ucotmxepp5loe6op3hy9hu_a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (48)"
+  },
+  "yt:ucovjlmqqiltekzxl0bcensq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:ucovpnckef8gjnqmedpfa-yq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:ucovqmqq2ovlxba7k8tue4bw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 115000"
+  },
+  "yt:ucoyaqfbjv_xsizpp4ldngyg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 12"
+  },
+  "yt:ucoyrwjfiwmrica8ztqmfu3g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 859"
+  },
+  "yt:ucp1vbgupl66oz8shi9l1raa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (40)"
+  },
+  "yt:ucp6kzgpoaid1jewvt0romvw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (226)"
+  },
+  "yt:ucp9hweedajttjr3_hn7fiha": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 572"
+  },
+  "yt:ucp9okfqxif4ttr-zia4ilxw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 80700"
+  },
+  "yt:ucpd5dnfyy7ukssdhkirxaew": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 64700"
+  },
+  "yt:ucpeyblnmuhz8g4ttycqnt9g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 10"
+  },
+  "yt:ucpje1hxhdalahs8aryiz6sg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 21500"
+  },
+  "yt:ucpmyubzbhzjfrebfay5v1pw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 7"
+  },
+  "yt:ucpoi4pw3uvcjqsaegd5mkja": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 39800"
+  },
+  "yt:ucpqy4o-hfyy799bq4ut-mxw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (330)"
+  },
+  "yt:ucpw8n9zzn7uyqhbjdiecomq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 741"
+  },
+  "yt:ucpwar89lgcqvkjk-3uwpdfg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1096)"
+  },
+  "yt:ucpwpnu7pgul48kvriuj9blg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 72"
+  },
+  "yt:ucpwzuyhjgrde51gtfqm2z_g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (95)"
+  },
+  "yt:ucq37ayhnqjqpl4tw2rl5ocg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 22"
+  },
+  "yt:ucq4qjvi_2suweelzbf8njla": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 34200"
+  },
+  "yt:ucq5ugxe_ekznqj9le3oxnkq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 116000"
+  },
+  "yt:ucq8tb-ow0ayl1rjasakybxa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 542"
+  },
+  "yt:ucq_ghxfhue5kp4qg9ff7fdg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (35)"
+  },
+  "yt:ucqap2zbo9pwzauode0oijcw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 34100"
+  },
+  "yt:ucqe5dsmcs8cfejlromcezba": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (111)"
+  },
+  "yt:ucqfmu3snsokyl467m2cw1pg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 34600"
+  },
+  "yt:ucqgrkeaxnvm4brbfh67ddhq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 11"
+  },
+  "yt:ucqi6xg6qsslpaxr8nfp4ugw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 18"
+  },
+  "yt:ucqid7wodumhazzpfolvgata": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (64)"
+  },
+  "yt:ucqk5gf8ukctpsrp6wz1vtea": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 24800"
+  },
+  "yt:ucqkpnmasqbhw6sbymodccdw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 27"
+  },
+  "yt:ucqmhipiz_9zdkdiq2avcuhw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 124000"
+  },
+  "yt:ucqqcrmce3eiaiaaotnshrgq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 147000"
+  },
+  "yt:ucqr-bwojlper-frhdzk5iwa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (691)"
+  },
+  "yt:ucqs7nw1v-6pq17rewid5zkw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (17)"
+  },
+  "yt:ucqspsqdnk9rzre9rn3-k30g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (38)"
+  },
+  "yt:ucqtamtql5n5q1ipfmvq-eua": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucqu5395g0yml70trjtczkva": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 72700"
+  },
+  "yt:ucqvpfo5plv20wvsqjdgyhzw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 49800"
+  },
+  "yt:ucqvri6vuw6rqbra1zwfl9rg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (594)"
+  },
+  "yt:ucqxaiwd4h206hxmhv9_bhwa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (127)"
+  },
+  "yt:ucqzeufzyzfuuy0xf1fqrfba": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 44"
+  },
+  "yt:ucqzrdpkbquc3e4jdpink7la": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 59"
+  },
+  "yt:ucr3f3-vd3b_uabqh5igm0-w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 536"
+  },
+  "yt:ucr3kwohlueaddraeo6s20ig": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1948)"
+  },
+  "yt:ucr3orr9jbhszdyzb5tndo4w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:ucr5ol7q6si31psxyhctlara": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (432)"
+  },
+  "yt:ucr9pviuy5oesu8qxqq5aavg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 219000"
+  },
+  "yt:ucr_o6ck-5kpoeqau1rt84ng": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 13"
+  },
+  "yt:ucra-krnfqwrsk48a4rbdebw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 9"
+  },
+  "yt:ucraqltygd0ov89vrygaofng": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 14"
+  },
+  "yt:ucrc93_v1j8t0namjuhdh_ww": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 248"
+  },
+  "yt:ucrcw-ykaw3tmup1lxdysqig": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 141000"
+  },
+  "yt:ucrg9nbewrr4hpjxzxjpex2a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 112"
+  },
+  "yt:ucrh0qgedyh4yhdhrnlinorg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 29"
+  },
+  "yt:ucrizdnblttk7amztqgdn1kg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:ucrjmyspefx1enwqubyypv9a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:ucrlg74qz6b2y4pb4ia8tlng": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (20)"
+  },
+  "yt:ucrluefyby2ph3zzp941slfq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucrnwnsyos9m4abowagpn3kg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25"
+  },
+  "yt:ucro0w0i9ldwief01tly8biw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 13"
+  },
+  "yt:ucrpe2yl_j4o1eemlfogoujg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 38"
+  },
+  "yt:ucrq41fgmfiutmdwxxse8ddq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (21)"
+  },
+  "yt:ucrqaqcsc-u6k-tclptnujaa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 89"
+  },
+  "yt:ucrrmyeepecf-m8cct6jcjxg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "no offer signal"
+  },
+  "yt:ucrwoxwfvugpdly_o8hhyraw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 48900"
+  },
+  "yt:ucrwu0axpttrxwdfmjqk7_na": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 677"
+  },
+  "yt:ucrwu0hkxe8hb3v_sbqag1xq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucrxm1g2zz_iogepizd8tjpq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 120"
+  },
+  "yt:ucrzpntrzr68nyqcw05xhjww": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (497)"
+  },
+  "yt:ucs0g-y5mfjahfvm3ov2bwvq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "no offer signal"
+  },
+  "yt:ucs6_08vgs3ja0uan9hfaftg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 29"
+  },
+  "yt:ucs_hjqiphowdz62r6heykpg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 29400"
+  },
+  "yt:ucsb7ktvgymxbauapzqp1nwq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 12"
+  },
+  "yt:ucsba0p0w9ztvvip6xcrqhbq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:ucscew3_edbst8iu-hvdgl9g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (66)"
+  },
+  "yt:ucsewdbomzpnpaajuosurhsa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:ucsgpinmayq8tenkakzkpelw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (40)"
+  },
+  "yt:ucsgvgoalalsfgu3yq-b9frq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:ucsha_u_jsbyasaz3vpvornq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1872)"
+  },
+  "yt:ucsi2ajonkghe0mkh46rlsfa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (827)"
+  },
+  "yt:ucsi8resjopsejdxzcmkxocg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25"
+  },
+  "yt:ucsmdwxcp--jbeowt7yukcvq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 91"
+  },
+  "yt:ucsrutaourj8-7cmq6m0p6yq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 743"
+  },
+  "yt:ucsskoy6l6rpmnkbmdiqdvsw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (130)"
+  },
+  "yt:ucsswt5aqqknzcjy1__5b6ug": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (51)"
+  },
+  "yt:ucstzun7hiiglu-2hnpswemw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 154"
+  },
+  "yt:ucsu-bd7-89cotshnj-iv35g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (672)"
+  },
+  "yt:ucsuzn9johcb_yrlz8b4nbcw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucswhmsz_7uw2_b3v834l9-w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (230)"
+  },
+  "yt:ucsznc59ego-uhpwflcngomw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 22200"
+  },
+  "yt:uct10obows3chdvcwbe_aj0w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:uct3m4duvjxx18qsgjmvxeuw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 21"
+  },
+  "yt:uct5npxdyne16dqa-jwoeatg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 266"
+  },
+  "yt:uctb8f5h8ukkg31zssu8ywtg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 26"
+  },
+  "yt:uctcfd0o_yunee6_qiixrm1g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:uctd394wtyopve1tgnbkkpnw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 411"
+  },
+  "yt:ucter2q59tffrsrvwf4pcqqa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 21900"
+  },
+  "yt:ucti09zuuzxcrk6wjhe60yha": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 470"
+  },
+  "yt:uctic2kziwb0i0c2fl5hpxxw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 205"
+  },
+  "yt:uctjkkxssthppa64qccsptog": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (49)"
+  },
+  "yt:uctjxa77nqamhvc8atv85rog": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2280000"
+  },
+  "yt:uctlrmv2tp_skkx7w8jdxbpq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 59"
+  },
+  "yt:uctmnhdzzdklumrmklu7ffqw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 12"
+  },
+  "yt:uctpe7eugq8tqtudzkn8esqg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 38300"
+  },
+  "yt:uctpfcgszksymenx1miuczrw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 62"
+  },
+  "yt:ucts5z3tb2rtv4ti_vi9x-eq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucts8wjq3ivzh4q99qmizchq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 480000"
+  },
+  "yt:uctsg6xv5tnj7zn-mlj9huuq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 67"
+  },
+  "yt:uctx3z13o0xp1x1a8xtpfmdg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 699"
+  },
+  "yt:uctyu5rxw0b3nualn1c5t52w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (None)"
+  },
+  "yt:uctzxji8bonsessn48nmhsbq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 29000"
+  },
+  "yt:ucu1n7mrlfu6-buub4exazqg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 7"
+  },
+  "yt:ucu3t8ni4dotomcs_vqypjbq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 906"
+  },
+  "yt:ucu45wpkfsg6bjtxrzeorsnq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 6"
+  },
+  "yt:ucu81ryznik23ad3zsft4-rq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 22"
+  },
+  "yt:ucu_yylhqrvb3zyok12evm3q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 6"
+  },
+  "yt:ucubmgi28evrpb_zbo1a93fg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 18"
+  },
+  "yt:ucudvvsl44opcyoikm2wdy-a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 44200"
+  },
+  "yt:ucufdcjvppazbimi5sajskog": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (512)"
+  },
+  "yt:ucugfoarl_jjub3xwembd2qa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:ucuggi7xbz98ue4-zhkrisdg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 22"
+  },
+  "yt:ucuixunjkwuwx6e8fdzbznaw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 35900"
+  },
+  "yt:ucujl_fwlvvetl8qqb4da_3a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "no offer signal"
+  },
+  "yt:ucujoqez7yh97ida15p3iczw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 28"
+  },
+  "yt:uculbdtbzifmk-axh6417lrq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 9"
+  },
+  "yt:uculru7laqqzplixidjppeha": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 319"
+  },
+  "yt:ucuqn_wjeqchypdvflzmhthq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucut5ogv8ez0fpir8jkf4lsw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 18"
+  },
+  "yt:ucut_czs0cj_2o-ineea09zq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:ucuu5oh4fqkx8u-1sqxeuccq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 5"
+  },
+  "yt:ucuwszoifqkjyghgymzygerq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1364)"
+  },
+  "yt:ucuxqhylx4zphhm1q4ygk2ea": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (233)"
+  },
+  "yt:ucuz_0bmewbdqkioxvzifbaw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:ucuzuzhry2ecfwpr4vq3rrtw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:ucv1zsdmjwql5spnoypl-qbg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:ucvbc1dn1aekfyobcrdo3h7g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 227000"
+  },
+  "yt:ucvct06wu6hozt5wj2famcpa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (14)"
+  },
+  "yt:ucvfggnjxuymx5yiw5deuika": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucvggf7kjosdo_9wcqwwafvw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 96"
+  },
+  "yt:ucvjkf5v9dknvjq5mo64erbw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 32"
+  },
+  "yt:ucvknvreeyxusn5bfgqiy75a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 53"
+  },
+  "yt:ucvkzm5rv-l-t7xtdys3u5-w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 31"
+  },
+  "yt:ucvl1brtslmqstlcqhcwrjza": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucvmenfd6c0bbtzcq0acrigg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 30700"
+  },
+  "yt:ucvowoshepsfzt2k1mtefqvg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 29100"
+  },
+  "yt:ucvr6wkgsswue_whpcxrkubw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 810"
+  },
+  "yt:ucvrrhssibpgs8_l7crh2foq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 743"
+  },
+  "yt:ucvsg6dakak09csz72_n4dcq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (284)"
+  },
+  "yt:ucvthypyiy7h8-mfxxfyuvda": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucvvbivqijs-zfprhvk7r0zg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 10"
+  },
+  "yt:ucvvbzsqkxu2y6dtwdooqfhw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:ucvwsr4sfm54n2k05bzk_syq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucvxq27yr1ndbit1x9osmo3q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 15"
+  },
+  "yt:ucw3o6s379ke3qmoeyh6dwvw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "no offer signal"
+  },
+  "yt:ucw3rnmxqdosjbqdemcp56va": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 53300"
+  },
+  "yt:ucw4xn6ic6reeyuyc7tzt2zg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 12"
+  },
+  "yt:ucw696pa1haj3fj1qq9absja": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 7"
+  },
+  "yt:ucw6xbgyk85kzslhn-avm0kq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (355)"
+  },
+  "yt:ucwacka9gvdfov1vbi6yjb6q": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 9"
+  },
+  "yt:ucwaymico3_uhnugfwf342rq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 617"
+  },
+  "yt:ucwc2raugwkfl6ebwkauh32a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (535)"
+  },
+  "yt:ucwchst1qxt3yzij3e-ei8iw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 33900"
+  },
+  "yt:ucwefhxpxjuadesgqixr6auq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (804)"
+  },
+  "yt:ucwgreimxxe1k_7hzyrtduiw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (83)"
+  },
+  "yt:ucwlz0a0kdospwiejcidz_tq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 972"
+  },
+  "yt:ucwmmpxys-3amxt7roiolfag": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 53"
+  },
+  "yt:ucwpzvjjhxcz-1ht7dzg7qdw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (24)"
+  },
+  "yt:ucwslu6utpazhsqce8cj6r8w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 41"
+  },
+  "yt:ucwtwrfuzvzel1i5f_stikjg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 138000"
+  },
+  "yt:ucwuhy4bfguwhjcvg6ncwzbw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 36600"
+  },
+  "yt:ucx--wca-jibaa9_vprthakq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 618"
+  },
+  "yt:ucx0a3vyhat_nsbk8le_ixzw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (30)"
+  },
+  "yt:ucx3ms5uotckf7vxvyvsp_jw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (529)"
+  },
+  "yt:ucx_loznpslm4pm31tkdb6jw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1100000"
+  },
+  "yt:ucxavqsc5vqik-lxidsk0hnq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 83"
+  },
+  "yt:ucxcxh_miejhzzbu5fibzaaq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 42"
+  },
+  "yt:ucxeyfidh0jvs1osauoetqyq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (261)"
+  },
+  "yt:ucxfsvglu99erk4kkgi_7pca": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 14"
+  },
+  "yt:ucxftefp4kmgujq98o_ycbmw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 525000"
+  },
+  "yt:ucxjdb6mco6kpxqusjkpf2qg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 34"
+  },
+  "yt:ucxjdfbong23hgagw6nqoz0g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 25"
+  },
+  "yt:ucxjubg9ebeobkw9xypwdqdg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 220"
+  },
+  "yt:ucxkaopbsevd3wlgh8glpesw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 9"
+  },
+  "yt:ucxknm7ehj-bzoaykpl79mhw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 35200"
+  },
+  "yt:ucxl5qho5pr5amrmhf1qs_2a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 90"
+  },
+  "yt:ucxon7j5rpfb6iubobtjgsda": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1135)"
+  },
+  "yt:ucxp118xvbowaclkeelfv4fa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 53"
+  },
+  "yt:ucxujnvttctv1flhzejzv7fa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucxy8sejowjkeecmwmxrv-wg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (510)"
+  },
+  "yt:ucxyqzeeufyzczpgabg_z5vg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucxz_lbqtovosp2vvymxdzfg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 72"
+  },
+  "yt:ucxzboiszd0v2qm7nc9zwtww": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (99)"
+  },
+  "yt:ucy379hmv2nzihcn6vfqb5yg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 3"
+  },
+  "yt:ucy4q5rn8dhzv7vsm5vnx9ga": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 20"
+  },
+  "yt:ucy5i_-opu6wqaqdxnwd0gig": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 94"
+  },
+  "yt:ucy5wify78trnhbahkiy1_kq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 540"
+  },
+  "yt:ucy7r7jakjrkgkw2z5f0k0mg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 49200"
+  },
+  "yt:ucy7tpyns6tndsz5dy-amsnw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 10"
+  },
+  "yt:ucy8_9gdp40f3lq7fxa-qhtq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 13"
+  },
+  "yt:ucy_3qzfsju6lgy-kydxks8a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 132"
+  },
+  "yt:ucyabib1u6fupuyjqhdg7pqa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:ucyd0cmgu-uvutaqespn87nw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 68"
+  },
+  "yt:ucye8eqnhq8h22fy2-vkszaw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucyez4q4lugj3g6kyoatv-kw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (10)"
+  },
+  "yt:ucyg7taie1-f_mmxhfdd9hkq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (59)"
+  },
+  "yt:ucyhibizvyteqbjr9f-c742g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 855"
+  },
+  "yt:ucyhomnmw0nmdzollphpsluq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 9"
+  },
+  "yt:ucyicemy5uxbfdthcyekh_ka": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 41000"
+  },
+  "yt:ucyikcoyoa4tox2tah45sufq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 10"
+  },
+  "yt:ucyivrng4dzf_hag6r4gp8ww": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (46)"
+  },
+  "yt:ucyld_vj1etiluykgp9gvnbg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 255"
+  },
+  "yt:ucylufflkvoki0ddw4jkacjw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:ucyml7aqek9ohztjv6wga4gw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 107000"
+  },
+  "yt:ucypjm0xwfdmndnbzgclae2g": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 38"
+  },
+  "yt:ucyrdartedt6pgbzej48kzoa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (122)"
+  },
+  "yt:ucys7umj2pwqgrastzjysgaw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 8"
+  },
+  "yt:ucyuw_u7ncrqsy6oc7snyjjg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 34700"
+  },
+  "yt:ucyvjjo0yumxptxc_flkwcbq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 128000"
+  },
+  "yt:ucyvwhuvg5pz3oiv-ajngj_a": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (None)"
+  },
+  "yt:ucyvxwxg67ob2jdvlbuohqcq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 53900"
+  },
+  "yt:ucyxq0zewmkyyeapi23ujxiq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (482)"
+  },
+  "yt:ucz-21e7vqahr_pik1kdapqa": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 4"
+  },
+  "yt:ucz0fmlnf4zyvvqbvjnfr1lq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 43"
+  },
+  "yt:ucz9vtyhyiizrqkacmyn9ama": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 70"
+  },
+  "yt:uczbleyvivblbkfbbkyayxba": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 54600"
+  },
+  "yt:uczc-4lz6czqublcd0rhj81w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 23"
+  },
+  "yt:uczc2zab1ywqshgeedocxtaw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 38300"
+  },
+  "yt:uczicv26tsjorfku0jjibtmq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 1"
+  },
+  "yt:uczinmqo5tsuwquz1ikekf4w": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (52)"
+  },
+  "yt:uczipocbgod-5-nh1k445fxq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 84"
+  },
+  "yt:uczjc__81i3vpsudj9nwcfow": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 0"
+  },
+  "yt:uczjoruhqjjzzcka1e7gaqmq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 43"
+  },
+  "yt:uczjsizd_6s2s26h8iqqsdhw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 41"
+  },
+  "yt:uczk-gklllb0s5bnjv9xqkeq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (344)"
+  },
+  "yt:uczkdsqn0haazs_gwspqukwg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 161000"
+  },
+  "yt:uczlrzki0hdussckclmr6elq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 62000"
+  },
+  "yt:uczminbmuqrqmsda-jfeboug": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 304"
+  },
+  "yt:ucznpoysw1_xjxrslxqyxrzq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (1253)"
+  },
+  "yt:uczomp7eiov13apfu1i5xmuq": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (169)"
+  },
+  "yt:uczujcch872tgfo3klxmjhwg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 571"
+  },
+  "yt:uczvufzyzjx3jpxxphdlc1tw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (213)"
+  },
+  "yt:uczw4xwfplc_mvkkuhkt_5aw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (92)"
+  },
+  "yt:uczxy-njzgbxcjcvya1cuftw": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "subs 2"
+  },
+  "yt:uczydph7k_5bxaghiedxpokg": {
+   "date": "2026-12-01",
+   "final": false,
+   "verdict": "low views (77)"
+  }
+ },
  "spend": {
   "2026-12": {
    "apify": 0.0,

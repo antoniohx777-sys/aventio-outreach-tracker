@@ -1,6 +1,6 @@
-## Lead run 2026-12-01 20:11 UTC
+## Lead run 2026-12-01 20:17 UTC
 
-- looked at: 0 · passed numbers: 0 · judged by Claude: 0 · **qualified: 0**
+- looked at: 775 · passed numbers: 42 · judged by Claude: 25 · **qualified: 0**
 - spend this month: Claude $0.00 / $15 · Apify $0.00 / $25
 - import file: `none (0 leads)`
 
