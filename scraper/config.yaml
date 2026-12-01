@@ -85,7 +85,7 @@ negative_keywords:
 youtube:
   # Queries are rotated across runs (state remembers where it stopped).
   # Each query costs 100 of your 10,000 free daily API units.
-  max_searches_per_run: 40
+  max_searches_per_run: 70
   queries:
     - forex mentorship
     - trading mentorship
@@ -113,7 +113,7 @@ youtube:
     - forex live trading session
 
 instagram:
-  enabled: true
+  enabled: true                 # auto-skipped while no APIFY_TOKEN secret exists
   # Apify actors (pay per result). Change only if you know what you're doing.
   hashtag_actor: apify~instagram-hashtag-scraper
   profile_actor: apify~instagram-profile-scraper
