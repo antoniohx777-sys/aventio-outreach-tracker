@@ -1,0 +1,68 @@
+[
+ {
+  "id": "d7601a30ab414cee",
+  "name": "RealTraderTim",
+  "handle": "@realtradertim",
+  "niche": "Futures Trading",
+  "followers": "16.6K",
+  "offer": "RealTraderTim Mentorship (plus Lifetime Discord + AIO Indicator)",
+  "price": "",
+  "tier": "1",
+  "status": "identified",
+  "gap": "Mentorship link and site both route to Whop checkouts (realtradertim-x-rise, lifetimediscord) — no application form or call booking visible, and the site leads with the indicator rather than the mentorship.",
+  "hook": "Watched your 28-minute ICT macros breakdown — curious what happens after someone clicks /go/mentor, because it looks like it drops them straight into a Whop checkout.",
+  "notes": "YOUTUBE · 16.6K subs\ntypical views/video: 4.7K (mean 4.9K)\nposts last 30d: 3 · last post 1d ago\nengagement: 3.2%\nfunnel seen: checkout, vsl / video\nAI confidence 78 — Individual ICT/NQ futures trader with 16.6k subs, actively posting, and selling a mentorship, Discord and indicator via Whop; the prop-firm affiliate links are secondary, and there is a clear funnel gap.\nyoutube: https://www.youtube.com/channel/UCtHtcLqY2ijPXrgIlNhztnw\nfunnel: https://realtradertim.net/go/aiosuite",
+  "date": "01 Dec 2026",
+  "source": "youtube",
+  "links": {
+   "youtube": "https://www.youtube.com/channel/UCtHtcLqY2ijPXrgIlNhztnw",
+   "instagram": "",
+   "funnel": "https://realtradertim.net/go/aiosuite"
+  },
+  "confidence": 78
+ },
+ {
+  "id": "e9e5f8c1605d40e7",
+  "name": "Goldbach Time by Ajay Shanbhag",
+  "handle": "@goldbachtime-p5j",
+  "niche": "Futures Trading",
+  "followers": "6.4K",
+  "offer": "Goldbach Time Skool community + Goldbach Time Live Trading",
+  "price": "$350 (Time Traders) / $35/month (Live Trading)",
+  "tier": "2",
+  "status": "identified",
+  "gap": "YouTube links go straight to two Skool 'about' pages ($350 one-time and $35/mo). There is no VSL, application or call booking to move 747 members into a higher-ticket offer.",
+  "hook": "Saw your 'ICT vs Time: same BTC trade, −$185 vs +$513' short. That comparison sells hard, but it drops viewers straight onto a Skool checkout.",
+  "notes": "YOUTUBE · 6.4K subs\ntypical views/video: 2.7K (mean 2.6K)\nposts last 30d: 15 · last post 0d ago\nengagement: 4.2%\nfunnel seen: application form, checkout, dm-only, vsl / video\nAI confidence 85 — Independent futures/NQ educator, posting daily, who personally sells a paid Skool education community and live trading room; the offers are low-ticket, so he fits tier 2.\nyoutube: https://www.youtube.com/channel/UCKjYF2bwKR5QNR_EJ3qejIg\nfunnel: https://www.skool.com/time-traders/about",
+  "date": "01 Dec 2026",
+  "source": "youtube",
+  "links": {
+   "youtube": "https://www.youtube.com/channel/UCKjYF2bwKR5QNR_EJ3qejIg",
+   "instagram": "",
+   "funnel": "https://www.skool.com/time-traders/about"
+  },
+  "confidence": 85
+ },
+ {
+  "id": "03391d9c7aaf45f9",
+  "name": "HarshTrades",
+  "handle": "@harrshfx",
+  "niche": "Forex Trading",
+  "followers": "10.8K",
+  "offer": "HarshTrades Gold Mentorship (Batch 6, 3-month)",
+  "price": "",
+  "tier": "1",
+  "status": "identified",
+  "gap": "The mentorship page has an application form, but the YouTube links are split across a Telegram 'I want to join VIP' DM, three Telegram channels and prop-firm affiliate refs. There's no VSL or call booking, so 10k-sub traffic leaks into Telegram DMs.",
+  "hook": "Watched the Day 7 'Road to $10k Payout' vlog. That daily series is basically a ready-made VSL for Batch 6, so I'm curious where those viewers actually land.",
+  "notes": "YOUTUBE · 10.8K subs\ntypical views/video: 7.5K (mean 13.2K)\nposts last 30d: 18 · last post 0d ago\nengagement: 1.9%\nfunnel seen: application form\nAI confidence 80 — Independent gold/forex trader who is the face of a paid 3-month cohort mentorship and posts actively (18 videos in 30 days), with a fragmented funnel led by Telegram and affiliate links.\nyoutube: https://www.youtube.com/channel/UCku6v3GBY55AMUdBOI1XjsQ\ninstagram: https://www.instagram.com/_harshtrades/\nfunnel: https://harshtrades.com/mentorship",
+  "date": "01 Dec 2026",
+  "source": "youtube",
+  "links": {
+   "youtube": "https://www.youtube.com/channel/UCku6v3GBY55AMUdBOI1XjsQ",
+   "instagram": "https://www.instagram.com/_harshtrades/",
+   "funnel": "https://harshtrades.com/mentorship"
+  },
+  "confidence": 80
+ }
+]
