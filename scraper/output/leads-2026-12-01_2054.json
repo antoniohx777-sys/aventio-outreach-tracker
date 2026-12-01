@@ -1,0 +1,68 @@
+[
+ {
+  "id": "d0aef15c5e584692",
+  "name": "Ben Kelly",
+  "handle": "@acquisitionace",
+  "niche": "Buying Businesses",
+  "followers": "18.4K",
+  "offer": "Acquisition Ace coaching program (1-on-1 coaching, daily live calls, deal reviews, lender network)",
+  "price": "",
+  "tier": "2",
+  "status": "identified",
+  "gap": "Mismatched proof: the YouTube bio claims 186+ Aces and $101M+ closed, while the training page says 200+ members and $330M+. Only 1 video in the last 30 days despite promising weekly uploads.",
+  "hook": "Saw your veterans $0-down SBA video. Smart timing on that rule change. I noticed your YouTube bio and training page quote different deal numbers, though.",
+  "notes": "YOUTUBE · 18.4K subs\ntypical views/video: 2.8K (mean 3.9K)\nposts last 30d: 1 · last post 1d ago\nengagement: 2.9%\nfunnel seen: application form, booking calendar\nlocation: US (stated country US, SBA loans, US case studies in SC and TX, USD)\nAI confidence 82 — Ben Kelly is the US-based face of Acquisition Ace and sells his own high-touch business-acquisition coaching program via booked calls; the funnel already exists, so he lands at tier 2.\nyoutube: https://www.youtube.com/channel/UCqd4Kty_OwA3LGn661B6fDg\ninstagram: https://www.instagram.com/benkellyone/\nfunnel: https://www.acquisitionace.com/free-training/yt",
+  "date": "01 Dec 2026",
+  "source": "youtube",
+  "links": {
+   "youtube": "https://www.youtube.com/channel/UCqd4Kty_OwA3LGn661B6fDg",
+   "instagram": "https://www.instagram.com/benkellyone/",
+   "funnel": "https://www.acquisitionace.com/free-training/yt"
+  },
+  "confidence": 82
+ },
+ {
+  "id": "7dd53e881e4740fa",
+  "name": "Jed Morris",
+  "handle": "@jedbmorris",
+  "niche": "Buying Businesses",
+  "followers": "9.2K",
+  "offer": "Searcher School Premium (Skool paid community with weekly live deal review)",
+  "price": "$197/mo (annual $99.75/mo)",
+  "tier": "2",
+  "status": "identified",
+  "gap": "Main CTA sends viewers to a free Skool group, and the $197/mo Premium upsell only appears on the Skool About page. There's no VSL, application or call booking for a higher-ticket deal-review offer.",
+  "hook": "Your 'Buy a Business and Keep Your Job Is a Lie' video got me thinking about where those W-2 viewers go after they join the free Searcher School.",
+  "notes": "YOUTUBE · 9.2K subs\ntypical views/video: 10K (mean 10.7K)\nposts last 30d: 14 · last post 2d ago\nengagement: 2.1%\nfunnel seen: application form, checkout, dm-only, vsl / video\nlocation: US (stated US, San Diego cues, USD pricing, Air Force veteran)\nAI confidence 80 — Jed is a US-based, on-camera personal brand in acquisition entrepreneurship who sells his own paid community, but it's a low-ticket $197/mo Skool tier, so this is tier 2.\nyoutube: https://www.youtube.com/channel/UCoVBGxYnmoOQSTtCUKVMfiw\ninstagram: https://www.instagram.com/slothmanking/\nfunnel: https://jedmorris.substack.com",
+  "date": "01 Dec 2026",
+  "source": "youtube",
+  "links": {
+   "youtube": "https://www.youtube.com/channel/UCoVBGxYnmoOQSTtCUKVMfiw",
+   "instagram": "https://www.instagram.com/slothmanking/",
+   "funnel": "https://jedmorris.substack.com"
+  },
+  "confidence": 80
+ },
+ {
+  "id": "d112252dff90462a",
+  "name": "Alex Mineo",
+  "handle": "@amineoflips",
+  "niche": "Real Estate",
+  "followers": "10.3K",
+  "offer": "Elite Partnership (land wholesaling coaching/partnership program)",
+  "price": "",
+  "tier": "1",
+  "status": "identified",
+  "gap": "YouTube traffic goes straight to a bare Calendly 'Elite Partnership Call' link, with no VSL, training or nurture sequence to pre-sell and qualify viewers before they book.",
+  "hook": "Watched your live $330,000 seller call breakdown. Curious how many of those viewers actually end up on the Elite Partnership Calendly, and what happens to the rest?",
+  "notes": "YOUTUBE · 10.3K subs\ntypical views/video: 3.4K (mean 3.9K)\nposts last 30d: 2 · last post 0d ago\nengagement: 3.7%\nfunnel seen: application form, booking calendar, checkout\nlocation: US (stated country US; Florida-style waterfront/palm setting, USD figures)\nAI confidence 82 — Alex Mineo is a US-based, on-camera personal brand teaching land wholesaling who sells a call-booked 'Elite Partnership' program, but his acquisition path is a raw Calendly link with no visible pre-sell layer.\nyoutube: https://www.youtube.com/channel/UC8ZDCuKsqBfHjs9tQe0uIug\ninstagram: https://www.instagram.com/alexmineo_/\nfunnel: https://calendly.com/d/cwjd-pvy-5g8/elite-partnership-call-youtube",
+  "date": "01 Dec 2026",
+  "source": "youtube",
+  "links": {
+   "youtube": "https://www.youtube.com/channel/UC8ZDCuKsqBfHjs9tQe0uIug",
+   "instagram": "https://www.instagram.com/alexmineo_/",
+   "funnel": "https://calendly.com/d/cwjd-pvy-5g8/elite-partnership-call-youtube"
+  },
+  "confidence": 82
+ }
+]

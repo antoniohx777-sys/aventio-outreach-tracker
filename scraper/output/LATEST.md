@@ -1,15 +1,15 @@
-## Lead run 2026-12-01 20:28 UTC
+## Lead run 2026-12-01 20:54 UTC
 
-- looked at: 37 · passed numbers: 26 · judged by Claude: 25 · **qualified: 3**
-- spend this month: Claude $0.33 / $15 · Apify $0.00 / $25
-- import file: `scraper/output/leads-2026-12-01_2028.json`
+- looked at: 1450 · passed numbers: 16 · judged by Claude: 8 · **qualified: 3**
+- spend this month: Claude $0.53 / $30 · Apify $0.00 / $15
+- import file: `scraper/output/leads-2026-12-01_2054.json`
 
-- **RealTraderTim** @realtradertim (16.6K, youtube) — RealTraderTim Mentorship (plus Lifetime Discord + AIO Indicator)
-  - gap: Mentorship link and site both route to Whop checkouts (realtradertim-x-rise, lifetimediscord) — no application form or call booking visible, and the site leads with the indicator rather than the mentorship.
-  - hook: Watched your 28-minute ICT macros breakdown — curious what happens after someone clicks /go/mentor, because it looks like it drops them straight into a Whop checkout.
-- **Goldbach Time by Ajay Shanbhag** @goldbachtime-p5j (6.4K, youtube) — Goldbach Time Skool community + Goldbach Time Live Trading
-  - gap: YouTube links go straight to two Skool 'about' pages ($350 one-time and $35/mo). There is no VSL, application or call booking to move 747 members into a higher-ticket offer.
-  - hook: Saw your 'ICT vs Time: same BTC trade, −$185 vs +$513' short. That comparison sells hard, but it drops viewers straight onto a Skool checkout.
-- **HarshTrades** @harrshfx (10.8K, youtube) — HarshTrades Gold Mentorship (Batch 6, 3-month)
-  - gap: The mentorship page has an application form, but the YouTube links are split across a Telegram 'I want to join VIP' DM, three Telegram channels and prop-firm affiliate refs. There's no VSL or call booking, so 10k-sub traffic leaks into Telegram DMs.
-  - hook: Watched the Day 7 'Road to $10k Payout' vlog. That daily series is basically a ready-made VSL for Batch 6, so I'm curious where those viewers actually land.
+- **Ben Kelly** @acquisitionace (18.4K, youtube) — Acquisition Ace coaching program (1-on-1 coaching, daily live calls, deal reviews, lender network)
+  - gap: Mismatched proof: the YouTube bio claims 186+ Aces and $101M+ closed, while the training page says 200+ members and $330M+. Only 1 video in the last 30 days despite promising weekly uploads.
+  - hook: Saw your veterans $0-down SBA video. Smart timing on that rule change. I noticed your YouTube bio and training page quote different deal numbers, though.
+- **Jed Morris** @jedbmorris (9.2K, youtube) — Searcher School Premium (Skool paid community with weekly live deal review)
+  - gap: Main CTA sends viewers to a free Skool group, and the $197/mo Premium upsell only appears on the Skool About page. There's no VSL, application or call booking for a higher-ticket deal-review offer.
+  - hook: Your 'Buy a Business and Keep Your Job Is a Lie' video got me thinking about where those W-2 viewers go after they join the free Searcher School.
+- **Alex Mineo** @amineoflips (10.3K, youtube) — Elite Partnership (land wholesaling coaching/partnership program)
+  - gap: YouTube traffic goes straight to a bare Calendly 'Elite Partnership Call' link, with no VSL, training or nurture sequence to pre-sell and qualify viewers before they book.
+  - hook: Watched your live $330,000 seller call breakdown. Curious how many of those viewers actually end up on the Elite Partnership Calendly, and what happens to the rest?
