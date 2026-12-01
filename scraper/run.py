@@ -14,7 +14,9 @@ import csv
 import json
 import logging
 import os
+import signal
 import sys
+import time
 import uuid
 from dataclasses import asdict
 from datetime import date, datetime, timezone
@@ -95,13 +97,19 @@ class Run:
         self.judged: set[str] = set()   # one Claude look per creator per run
         self.stats = {"looked_at": 0, "passed_numbers": 0, "sent_to_claude": 0, "qualified": 0}
         self.qualifier = None
+        # Finish well inside the 30-minute GitHub job limit so results always get saved.
+        self.deadline = time.monotonic() + 60 * cfg.get("max_run_minutes", 20)
+        self.timed_out = False
         if not dry_run:
             from leadgen.qualify import Qualifier
             self.qualifier = Qualifier(cfg)
 
     @property
     def done(self) -> bool:
-        return len(self.leads) >= self.cfg["target_qualified_per_run"]
+        if not self.timed_out and time.monotonic() > self.deadline:
+            self.timed_out = True
+            log.warning("Time budget (%s min) reached — wrapping up and saving.", self.cfg.get("max_run_minutes", 20))
+        return self.timed_out or len(self.leads) >= self.cfg["target_qualified_per_run"]
 
     def _claude_budget_left(self) -> bool:
         b, cc = self.cfg["budget"], self.cfg["claude"]
@@ -252,17 +260,26 @@ def main() -> int:
     state = State(Path(a.state))
     run = Run(cfg, state, a.dry_run)
     ig_from_yt: list[str] = []
+
+    def _stop(signum, frame):  # GitHub cancels/timeouts send SIGTERM/SIGINT
+        raise KeyboardInterrupt
+    signal.signal(signal.SIGTERM, _stop)
+
+    path = None
     try:
         if not a.no_youtube:
             run.run_youtube(ig_from_yt)
         if not a.no_instagram and not run.done:
             run.run_instagram(ig_from_yt)
+    except KeyboardInterrupt:
+        log.warning("Stopped early — saving what was found so far.")
     finally:
+        # Always save leads + state, even when the run is cut short.
+        path = export(run.leads, Path(a.out))
         if run.qualifier:
             state.add_spend("claude", run.qualifier.usd)
         state.save()
 
-    path = export(run.leads, Path(a.out))
     month = state._month()
     summary = (
         f"## Lead run {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC\n\n"

@@ -7,6 +7,9 @@
 # 8/day × 5 days ≈ 40/week → 10–20 Looms after your own review.
 target_qualified_per_run: 8
 
+# Stop searching after this many minutes and save (GitHub kills jobs at 30).
+max_run_minutes: 20
+
 icp:
   description: >
     A creator who is personally the face and the name of their brand (on
