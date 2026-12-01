@@ -168,7 +168,7 @@ class EndToEndTests(unittest.TestCase):
             r = runner.Run.__new__(runner.Run)
             r.cfg, r.state, r.dry = cfg, state, False
             r.http = FakeHTTP()
-            r.leads, r.stats = [], {"looked_at": 0, "passed_numbers": 0, "sent_to_claude": 0, "qualified": 0}
+            r.leads, r.judged, r.stats = [], set(), {"looked_at": 0, "passed_numbers": 0, "sent_to_claude": 0, "qualified": 0}
             r.qualifier = Qualifier(cfg, client=fake_claude())
             with mock.patch.dict("os.environ", {"YOUTUBE_API_KEY": "x"}), \
                     mock.patch.object(youtube, "datetime", wraps=datetime) as dt:
@@ -188,11 +188,29 @@ class EndToEndTests(unittest.TestCase):
             self.assertTrue(path.exists())
             self.assertTrue((d / "out" / "all-leads.csv").read_text().startswith("date,name"))
             # second run: nobody is re-judged
-            r.leads = []
+            r.leads, r.judged = [], set()
             calls = r.qualifier.calls
             with mock.patch.dict("os.environ", {"YOUTUBE_API_KEY": "x"}):
                 r.run_youtube([])
             self.assertEqual(r.qualifier.calls, calls)
+
+    def test_bad_key_stops_claude_and_no_double_judging(self):
+        import anthropic
+        client = mock.MagicMock()
+        resp = mock.MagicMock(status_code=401, headers={})
+        client.beta.messages.parse.side_effect = anthropic.AuthenticationError(
+            "invalid x-api-key", response=resp, body=None)
+        with tempfile.TemporaryDirectory() as d:
+            r = runner.Run.__new__(runner.Run)
+            r.cfg, r.state, r.dry = CFG, State(Path(d) / "s.json"), False
+            r.http = FakeHTTP()
+            r.leads, r.judged = [], set()
+            r.stats = {"looked_at": 0, "passed_numbers": 0, "sent_to_claude": 0, "qualified": 0}
+            r.qualifier = Qualifier(CFG, client=client)
+            with mock.patch.dict("os.environ", {"YOUTUBE_API_KEY": "x"}):
+                r.run_youtube([])
+            self.assertEqual(client.beta.messages.parse.call_count, 1)   # stopped after first 401
+            self.assertFalse(r.state.seen("yt:GOOD"))                      # retried next run
 
     def test_claude_call_shape(self):
         client = fake_claude()

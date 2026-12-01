@@ -78,6 +78,7 @@ class Run:
         self.cfg, self.state, self.dry = cfg, state, dry_run
         self.http = requests.Session()
         self.leads: list[dict] = []
+        self.judged: set[str] = set()   # one Claude look per creator per run
         self.stats = {"looked_at": 0, "passed_numbers": 0, "sent_to_claude": 0, "qualified": 0}
         self.qualifier = None
         if not dry_run:
@@ -90,6 +91,8 @@ class Run:
 
     def _claude_budget_left(self) -> bool:
         b, cc = self.cfg["budget"], self.cfg["claude"]
+        if self.qualifier and self.qualifier.disabled:
+            return False
         spent = self.state.spent("claude") + (self.qualifier.usd if self.qualifier else 0)
         calls = self.qualifier.calls if self.qualifier else self.stats["sent_to_claude"]
         return spent < b["monthly_claude_usd"] and calls < cc["max_llm_calls_per_run"]
@@ -115,9 +118,12 @@ class Run:
             self.state.mark(key, "no offer signal")
             return
 
+        if key in self.judged:
+            return
         if not self._claude_budget_left():
             log.info("Claude cap reached — %s left for next run", cand.handle)
             return  # not marked: gets picked up next run
+        self.judged.add(key)
         self.stats["sent_to_claude"] += 1
         if self.dry:
             log.info("[dry-run] would judge %s %s (%s, %s views, hits=%s)", cand.platform, cand.handle,
@@ -137,7 +143,7 @@ class Run:
 
     # ── sources ─────────────────────────────────────────────
     def run_youtube(self, ig_handles: list[str]) -> None:
-        key = os.environ.get("YOUTUBE_API_KEY")
+        key = (os.environ.get("YOUTUBE_API_KEY") or "").strip()
         if not key:
             log.warning("YOUTUBE_API_KEY not set — skipping YouTube")
             return
@@ -157,7 +163,7 @@ class Run:
 
     def run_instagram(self, extra_handles: list[str]) -> None:
         icfg, b = self.cfg["instagram"], self.cfg["budget"]
-        token = os.environ.get("APIFY_TOKEN")
+        token = (os.environ.get("APIFY_TOKEN") or "").strip()
         if not (icfg.get("enabled") and token):
             log.info("Instagram skipped (disabled or APIFY_TOKEN not set)")
             return
