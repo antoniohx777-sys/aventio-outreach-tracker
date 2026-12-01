@@ -41,8 +41,12 @@ def funnel_links(urls: Iterable[str]) -> list[str]:
 def keyword_hits(text: str, keywords: Iterable[str], whole_word: bool = False) -> list[str]:
     t = (text or "").lower()
     if whole_word:
-        return sorted({str(k) for k in keywords
-                       if re.search(r"(?<![a-z0-9])" + re.escape(str(k).lower()) + r"(?![a-z0-9])", t)})
+        def pat(k: str) -> str:
+            # word boundaries only next to letters/digits, so symbols like ₹ still match "₹4999"
+            left = r"(?<![a-z0-9])" if k[:1].isalnum() else ""
+            right = r"(?![a-z0-9])" if k[-1:].isalnum() else ""
+            return left + re.escape(k) + right
+        return sorted({str(k) for k in keywords if re.search(pat(str(k).lower()), t)})
     return sorted({str(k) for k in keywords if str(k).lower() in t})
 
 
@@ -54,16 +58,26 @@ def typical(values: list[int], metric: str) -> tuple[Optional[int], Optional[int
     return (int(median(values)) if metric == "median" else m), m
 
 
+EN_STOP = set("""the and to my you how i for a of in is it this that with your on we are be
+not what why when was from at me our do get can an if or all just so its i'm don't you're
+who much more about make made first ever best way out up into one money""".split())
+
+
 def looks_english(text: str) -> bool:
-    """Cheap heuristic: mostly ASCII letters and some common English words."""
+    """Heuristic: mostly ASCII letters AND enough common English function words.
+
+    Catches German/Portuguese/Spanish titles (few English stopwords) and
+    Hindi/Arabic scripts (non-ASCII letters)."""
     t = (text or "").lower()
-    if not t.strip():
-        return True
     letters = [c for c in t if c.isalpha()]
-    if letters and sum(c.isascii() for c in letters) / len(letters) < 0.85:
+    if not letters:
+        return True
+    if sum(c.isascii() for c in letters) / len(letters) < 0.85:
         return False
-    common = (" the ", " and ", " to ", " my ", " you ", " how ", " i ", " for ", " trading", " trade")
-    return any(w in f" {t} " for w in common)
+    words = re.findall(r"[a-z']+", t)
+    if len(words) < 15:
+        return True  # too little text to judge
+    return sum(w in EN_STOP for w in words) / len(words) >= 0.08
 
 
 def parse_iso_duration(d: str) -> int:
@@ -73,3 +87,7 @@ def parse_iso_duration(d: str) -> int:
         return 0
     days, h, mi, s = (int(x or 0) for x in m.groups())
     return days * 86400 + h * 3600 + mi * 60 + s
+
+
+def whole_words(text: str, words: Iterable[str]) -> list[str]:
+    return keyword_hits(text, words, whole_word=True)

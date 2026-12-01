@@ -14,7 +14,7 @@ import requests
 from .models import Candidate
 from .textutil import (
     extract_instagram, extract_urls, funnel_links, keyword_hits, looks_english,
-    parse_iso_duration, typical,
+    parse_iso_duration, typical, whole_words,
 )
 
 API = "https://www.googleapis.com/youtube/v3"
@@ -87,6 +87,10 @@ def build_candidate(ch: dict, videos: list[dict], cfg: dict, now: datetime) -> t
     icp, yt = cfg["icp"], cfg["icp"]["youtube"]
     sn, st = ch["snippet"], ch.get("statistics", {})
     subs = int(st.get("subscriberCount", 0))
+    country = (sn.get("country") or "").upper() or None
+    allowed = [c.upper() for c in icp.get("allowed_countries") or []]
+    if country and allowed and country not in allowed:
+        return None, f"country {country}"
 
     if not videos:
         return None, "no videos"
@@ -120,6 +124,18 @@ def build_candidate(ch: dict, videos: list[dict], cfg: dict, now: datetime) -> t
     neg = keyword_hits(sn.get("title", "") + " " + sn.get("description", ""), cfg["negative_keywords"], whole_word=True)
     if neg:
         return None, f"negative keyword {neg}"
+    oom = whole_words(" ".join([sn.get("title", ""), sn.get("description", ""), *titles]),
+                      cfg.get("out_of_market_signals") or [])
+    if oom:
+        return None, f"out of market {oom}"
+
+    def thumb(obj: dict) -> str | None:
+        th = obj.get("thumbnails") or {}
+        for size in ("high", "medium", "default"):
+            if th.get(size, {}).get("url"):
+                return th[size]["url"]
+        return None
+    images = [u for u in [thumb(sn)] + [thumb(v["snippet"]) for v in videos[:6]] if u]
 
     handle = sn.get("customUrl") or ch["id"]
     return Candidate(
@@ -139,15 +155,20 @@ def build_candidate(ch: dict, videos: list[dict], cfg: dict, now: datetime) -> t
         links=funnel_links(urls)[:15],
         instagram_handle=extract_instagram(desc_blob),
         keyword_hits=keyword_hits(text_all, cfg["offer_keywords"]),
+        image_urls=images[: cfg.get("claude", {}).get("images_per_lead", 4)],
+        country=country,
     ), "ok"
 
 
-def discover(yt: YouTube, queries: list[str], cfg: dict, is_seen, now: datetime | None = None) -> Iterator[tuple[Candidate | None, str, str]]:
-    """Yield (candidate|None, key, reason) for every new channel found."""
+def discover(yt: YouTube, queries: list, cfg: dict, is_seen, now: datetime | None = None) -> Iterator[tuple[Candidate | None, str, str]]:
+    """Yield (candidate|None, key, reason) for every new channel found.
+
+    queries: list of "query" or (niche, "query")."""
     now = now or datetime.now(timezone.utc)
     after = now - timedelta(days=cfg["icp"]["active_within_days"])
     ycfg = cfg["icp"]["youtube"]
-    for q in queries:
+    for item in queries:
+        niche, q = item if isinstance(item, (list, tuple)) else (None, item)
         try:
             ids = [c for c in yt.search_channels(q, after) if not is_seen(f"yt:{c}")]
         except QuotaExceeded:
@@ -175,4 +196,6 @@ def discover(yt: YouTube, queries: list[str], cfg: dict, is_seen, now: datetime 
                 log.warning("videos for %s failed: %s", key, e)
                 continue
             cand, reason = build_candidate(ch, vids, cfg, now)
+            if cand:
+                cand.niche_hint = niche
             yield cand, key, reason

@@ -28,6 +28,9 @@ class Candidate:
     funnel_links: list[str] = field(default_factory=list)
     funnel_signals: list[str] = field(default_factory=list)
     keyword_hits: list[str] = field(default_factory=list)
+    image_urls: list[str] = field(default_factory=list)  # avatar + thumbnails (face check)
+    country: Optional[str] = None                        # self-declared, if any
+    niche_hint: Optional[str] = None                     # niche whose search found them
 
 
 @dataclass
@@ -41,3 +44,5 @@ class Verdict:
     gap: str
     hook: str
     reason: str
+    location: str = "unknown"
+    face_visible: bool = True

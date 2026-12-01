@@ -1130,7 +1130,7 @@ async function importLeads(files) {
     let rows;
     try { rows = JSON.parse(await file.text()); } catch (e) { bad++; continue; }
     if (!Array.isArray(rows)) { bad++; continue; }
-    for (const r of rows) {
+    for (const r of rows.slice().reverse()) {   // reversed + unshift keeps the file's order on top
       if (!r || typeof r !== 'object' || !r.name) continue;
       const p = {
         id: genId(),

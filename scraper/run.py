@@ -32,6 +32,17 @@ ROOT = Path(__file__).parent
 log = logging.getLogger("leadgen")
 
 
+def all_queries(cfg: dict) -> list[tuple[str, str]]:
+    """(niche, query) pairs, interleaved so every run covers every niche."""
+    if "niches" not in cfg:
+        return [("Trading", q) for q in cfg["youtube"].get("queries", [])]
+    lists = [[(n, q) for q in v.get("queries", [])] for n, v in cfg["niches"].items()]
+    out = []
+    for i in range(max(map(len, lists), default=0)):
+        out += [l[i] for l in lists if i < len(l)]
+    return out
+
+
 def human(n: int) -> str:
     return f"{n/1000:.1f}K".replace(".0K", "K") if n >= 1000 else str(n)
 
@@ -47,6 +58,7 @@ def to_tracker(c: Candidate, v: Verdict) -> dict:
         stats.append(f"engagement: {c.engagement_rate*100:.1f}%")
     if c.funnel_signals:
         stats.append("funnel seen: " + ", ".join(c.funnel_signals))
+    stats.append(f"location: {v.location}")
     stats.append(f"AI confidence {v.confidence} — {v.reason}")
     links = {
         "youtube": c.url if c.platform == "youtube" else (c.youtube_url or ""),
@@ -57,7 +69,7 @@ def to_tracker(c: Candidate, v: Verdict) -> dict:
         "id": uuid.uuid4().hex[:16],
         "name": c.name,
         "handle": c.handle,
-        "niche": v.niche.capitalize() + " Trading",
+        "niche": v.niche,
         "followers": human(c.audience),
         "offer": v.offer,
         "price": v.price,
@@ -148,7 +160,7 @@ class Run:
             log.warning("YOUTUBE_API_KEY not set — skipping YouTube")
             return
         yt = youtube.YouTube(key, self.http)
-        queries = self.state.rotate("yt_query_cursor", self.cfg["youtube"]["queries"],
+        queries = self.state.rotate("yt_query_cursor", all_queries(self.cfg),
                                     self.cfg["youtube"]["max_searches_per_run"])
         try:
             for cand, k, reason in youtube.discover(yt, queries, self.cfg, self.state.seen):

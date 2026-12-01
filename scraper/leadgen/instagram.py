@@ -12,7 +12,7 @@ from statistics import mean
 import requests
 
 from .models import Candidate
-from .textutil import extract_urls, funnel_links, keyword_hits, looks_english, typical
+from .textutil import extract_urls, funnel_links, keyword_hits, looks_english, typical, whole_words
 
 APIFY = "https://api.apify.com/v2"
 log = logging.getLogger(__name__)
@@ -93,6 +93,11 @@ def build_candidate(p: dict, cfg: dict, now: datetime) -> tuple[Candidate | None
     neg = keyword_hits((p.get("fullName") or "") + " " + bio, cfg["negative_keywords"], whole_word=True)
     if neg:
         return None, f"negative keyword {neg}"
+    oom = whole_words(bio + " " + " ".join(captions), cfg.get("out_of_market_signals") or [])
+    if oom:
+        return None, f"out of market {oom}"
+    images = [u for u in [p.get("profilePicUrlHD") or p.get("profilePicUrl")]
+              + [x.get("displayUrl") for x in posts[:6]] if u]
 
     yt = next((u for u in urls if "youtube.com" in u or "youtu.be" in u), None)
     return Candidate(
@@ -112,6 +117,7 @@ def build_candidate(p: dict, cfg: dict, now: datetime) -> tuple[Candidate | None
         links=funnel_links(urls),
         youtube_url=yt,
         keyword_hits=keyword_hits(" ".join([bio, *captions, *urls]), cfg["offer_keywords"]),
+        image_urls=images[: cfg.get("claude", {}).get("images_per_lead", 4)],
     ), "ok"
 
 

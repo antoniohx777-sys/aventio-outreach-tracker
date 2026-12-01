@@ -4,17 +4,23 @@
 # ─────────────────────────────────────────────────────────────
 
 # How many QUALIFIED leads to aim for per run. The run stops early once hit.
-# 4/day × 5 days ≈ 20/week → enough for 10–20 Looms after your own review.
-target_qualified_per_run: 4
+# 8/day × 5 days ≈ 40/week → 10–20 Looms after your own review.
+target_qualified_per_run: 8
 
 icp:
   description: >
-    Independent trader who SELLS a trading mentorship / coaching program /
-    paid community (forex, futures, indices, crypto, options, stocks).
-    Must be the operator themself (a person, not a media brand, broker,
-    prop firm, signal-bot reseller or news channel). Actively posting.
+    A creator who is personally the face and the name of their brand (on
+    camera, not a faceless/voice-only or company-branded channel) and who SELLS
+    their own paid program: mentorship, coaching, course, mastermind,
+    accelerator or paid community, in one of the niches below. Based in and
+    selling to the US, UK, Canada, Australia, Ireland or New Zealand.
+    Actively posting.
   require_english: true
   active_within_days: 30          # must have posted in the last N days
+
+  # ISO country codes. YouTube channels that state another country are dropped
+  # before Claude; for the rest Claude judges location from the content.
+  allowed_countries: [US, GB, CA, AU, IE, NZ]
 
   youtube:
     min_subscribers: 1000
@@ -33,6 +39,82 @@ icp:
   # Claude's confidence (0-100) needed to call a lead qualified.
   min_confidence: 75
 
+# Niches to hunt. Each run takes queries from every niche in turn.
+# Each YouTube query costs 100 of your 10,000 free daily API units.
+niches:
+  Trading:
+    about: forex, futures, crypto, options or stock trading mentorships and paid trading communities
+    queries:
+      - forex mentorship
+      - trading mentorship
+      - futures trading mentorship
+      - ict trading mentorship
+      - how I became a funded trader
+      - day trading mentor
+      - nasdaq futures day trading
+      - my trading students results
+      - full time trader day in the life
+      - funded trader payout
+      - options trading mentor
+      - trading psychology mentor
+      - nq futures strategy
+  Investing:
+    about: stock/dividend investing, wealth-building, syndications, alternative investments and investor clubs
+    queries:
+      - how I invest my money
+      - dividend investing passive income
+      - build wealth investing coach
+      - multifamily syndication
+      - alternative investments passive income
+      - stock market investing course
+      - how I built my portfolio
+      - self storage investing
+      - passive income investing strategy
+      - investor club
+      - private credit investing
+  Real Estate:
+    about: real estate investing education (wholesaling, flipping, rentals, short-term rentals, creative finance, land)
+    queries:
+      - real estate investing mentor
+      - wholesaling real estate
+      - how I bought my first rental property
+      - creative finance real estate
+      - subject to real estate deals
+      - airbnb arbitrage
+      - fix and flip real estate
+      - house hacking
+      - brrrr method
+      - seller financing deals
+      - land flipping
+      - real estate coaching program
+  Buying Businesses:
+    about: acquisition entrepreneurship, buying small/boring businesses, SBA deals, search funds
+    queries:
+      - buying a business
+      - how I bought a small business
+      - acquisition entrepreneurship
+      - buy a business with no money
+      - sba loan business acquisition
+      - buying boring businesses
+      - search fund
+      - seller financing business acquisition
+      - buying a laundromat
+      - buying a car wash
+  Online Business:
+    about: agency, ecommerce, Amazon/Shopify, high-ticket sales, AI automation, make-money-online and online-business coaching
+    queries:
+      - how I started my agency
+      - smma
+      - ai automation agency
+      - make money online
+      - ecommerce store results
+      - amazon fba coaching
+      - high ticket sales closer
+      - dropshipping mentor
+      - start an online business
+      - scale my coaching business
+      - how I make 10k a month online
+
 # Words that suggest they sell a program. A lead needs >= 1 hit (bio / channel
 # description / recent titles / link-in-bio page) before Claude ever sees it.
 offer_keywords:
@@ -40,6 +122,7 @@ offer_keywords:
   - mentoring
   - mentor
   - coaching
+  - coach
   - "1on1"
   - "1:1"
   - one on one
@@ -47,11 +130,19 @@ offer_keywords:
   - academy
   - course
   - masterclass
+  - mastermind
+  - accelerator
+  - incubator
+  - cohort
   - community
   - inner circle
+  - investor club
   - apply
   - application
   - book a call
+  - free training
+  - webinar
+  - workshop
   - discord
   - whop.com
   - skool.com
@@ -63,7 +154,7 @@ offer_keywords:
   - beacons.ai
   - launchpass
 
-# Hard rejects — any of these in the name/bio and the lead is dropped.
+# Hard rejects — any of these (whole word) in the name/bio and the lead is dropped.
 negative_keywords:
   - news
   - official
@@ -81,36 +172,31 @@ negative_keywords:
   - "investing.com"
   - "bloomberg"
   - "tradingview"
+  - podcast network
+  - media
+
+# Signs the creator sells outside the target markets (whole word, in the
+# channel description and recent titles) → dropped before Claude.
+out_of_market_signals:
+  - "₹"
+  - rupees
+  - inr
+  - lakh
+  - crore
+  - hindi
+  - urdu
+  - tamil
+  - telugu
+  - bengali
+  - naira
+  - kenya
+  - nigeria
+  - pakistan
+  - india
+  - philippines
 
 youtube:
-  # Queries are rotated across runs (state remembers where it stopped).
-  # Each query costs 100 of your 10,000 free daily API units.
-  max_searches_per_run: 70
-  queries:
-    - forex mentorship
-    - trading mentorship
-    - forex mentor results
-    - futures trading mentorship
-    - ict trading mentorship
-    - smart money concepts mentorship
-    - how I became a funded trader
-    - passed prop firm challenge
-    - day trading mentor
-    - nasdaq futures day trading
-    - gold scalping strategy
-    - forex trading journey
-    - trading student results
-    - my trading students
-    - full time trader day in the life
-    - funded trader payout
-    - crypto trading mentorship
-    - options trading mentor
-    - forex trading strategy that works
-    - trading psychology mentor
-    - supply and demand trading strategy
-    - nq futures strategy
-    - es futures scalping
-    - forex live trading session
+  max_searches_per_run: 60
 
 instagram:
   enabled: true                 # auto-skipped while no APIFY_TOKEN secret exists
@@ -122,29 +208,30 @@ instagram:
   hashtags:
     - forexmentor
     - tradingmentor
-    - tradingmentorship
-    - forexmentorship
-    - forextrader
-    - futurestrading
-    - daytrader
     - fundedtrader
-    - propfirm
-    - smartmoneyconcepts
-    - ictconcepts
-    - forexlifestyle
-    - tradingcoach
-    - nasdaqtrader
-    - goldtrader
+    - realestateinvesting
+    - realestatecoach
+    - wholesalingrealestate
+    - creativefinance
+    - buyingabusiness
+    - acquisitionentrepreneur
+    - wealthbuilding
+    - dividendinvesting
+    - agencyowner
+    - onlinebusinesscoach
+    - ecommercecoach
+    - highticketsales
 
 claude:
   model: claude-opus-5-5
   effort: low                   # low is plenty for a classification task
-  max_llm_calls_per_run: 25     # hard cap per run
+  max_llm_calls_per_run: 60     # hard cap per run (~$0.02 each with thumbnails)
+  images_per_lead: 4            # profile picture + recent thumbnails for the face check
 
 # Hard monthly budget guard (USD). The run refuses to spend past these.
 budget:
-  monthly_claude_usd: 15
-  monthly_apify_usd: 25
+  monthly_claude_usd: 30
+  monthly_apify_usd: 15
   # Rough Apify cost per result, used for the guard. Check your Apify
   # console for the real rate and update if different.
   apify_usd_per_hashtag_post: 0.0023

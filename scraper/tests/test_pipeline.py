@@ -20,25 +20,31 @@ sys.path.insert(0, str(ROOT))
 
 import run as runner  # noqa: E402
 from leadgen import instagram, youtube  # noqa: E402
-from leadgen.qualify import Qualification, Qualifier  # noqa: E402
+from leadgen.qualify import Qualifier, build_qualification  # noqa: E402
 from leadgen.state import State  # noqa: E402
 
 NOW = datetime(2026, 12, 1, 12, tzinfo=timezone.utc)
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text())
+Qualification = build_qualification(list(CFG["niches"]))
 
 
 def iso(days_ago: float) -> str:
     return (NOW - timedelta(days=days_ago)).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def channel(cid, subs, desc, title="Trader Joe"):
-    return {"id": cid, "snippet": {"title": title, "description": desc, "customUrl": f"@{cid.lower()}"},
+def channel(cid, subs, desc, title="Trader Joe", country=None):
+    sn = {"title": title, "description": desc, "customUrl": f"@{cid.lower()}",
+          "thumbnails": {"high": {"url": f"https://yt3.example/{cid}.jpg"}}}
+    if country:
+        sn["country"] = country
+    return {"id": cid, "snippet": sn,
             "statistics": {"subscriberCount": str(subs)},
             "contentDetails": {"relatedPlaylists": {"uploads": f"UU{cid}"}}}
 
 
 def videos(views: list[int], first_age=3, gap=3, dur="PT12M"):
     return [{"id": f"v{i}", "snippet": {"title": f"How I trade gold for my students #{i}",
+                                         "thumbnails": {"medium": {"url": f"https://i.ytimg.example/v{i}.jpg"}},
                                          "description": "Join my mentorship https://whop.com/joe ig: instagram.com/joetrades",
                                          "publishedAt": iso(first_age + i * gap)},
              "statistics": {"viewCount": str(v), "likeCount": "80", "commentCount": "10"},
@@ -70,6 +76,29 @@ class YouTubeFilterTests(unittest.TestCase):
         c, why = youtube.build_candidate(channel("E", 8000, "Both my students and my newsletter readers win"),
                                          videos([5000] * 10), CFG, NOW)
         self.assertEqual(why, "ok")   # 'bot' in 'both', 'news' in 'newsletter' must not reject
+
+    def test_stated_country_outside_market(self):
+        c, why = youtube.build_candidate(channel("F", 8000, "Forex mentor", country="IN"), videos([5000] * 10), CFG, NOW)
+        self.assertIsNone(c)
+        self.assertEqual(why, "country IN")
+
+    def test_out_of_market_signal(self):
+        c, why = youtube.build_candidate(channel("G", 8000, "Join my mentorship, fees ₹4999 only"),
+                                         videos([5000] * 10), CFG, NOW)
+        self.assertIsNone(c)
+        self.assertIn("out of market", why)
+
+    def test_non_english_titles(self):
+        vids = videos([5000] * 10)
+        for v in vids:
+            v["snippet"]["title"] = "Mein Trading Alltag als Daytrader, so handle ich den DAX live mit Gewinn"
+        c, why = youtube.build_candidate(channel("H", 8000, "Trading Club Mitglieder"), vids, CFG, NOW)
+        self.assertEqual(why, "not English")
+
+    def test_images_collected(self):
+        c, _ = youtube.build_candidate(channel("I", 8000, "mentor"), videos([5000] * 10), CFG, NOW)
+        self.assertEqual(c.image_urls[0], "https://yt3.example/I.jpg")
+        self.assertEqual(len(c.image_urls), CFG["claude"]["images_per_lead"])
 
     def test_negative_keyword(self):
         c, why = youtube.build_candidate(channel("D", 8000, "Daily forex news and broker reviews"),
@@ -146,8 +175,9 @@ class FakeHTTP:
         return self._resp({}, text="<html><h1>Apply for mentorship</h1><a href=\"https://calendly.com/joe\">Book a call</a></html>")
 
 
-def fake_claude(qualified=True):
-    q = Qualification(qualified=qualified, confidence=88, niche="futures", offer="Joe's Futures Mentorship",
+def fake_claude(qualified=True, face=True, location="US (mentions NYC open)"):
+    q = Qualification(qualified=qualified, confidence=88, niche="Trading", offer="Joe's Futures Mentorship",
+                      face_visible=face, location=location,
                       price="", tier=1, gap="Application page with no VSL", hook="Saw your NQ breakdown video",
                       reason="sells a 1:1 futures mentorship")
     resp = SimpleNamespace(parsed_output=q, stop_reason="end_turn",
@@ -181,7 +211,8 @@ class EndToEndTests(unittest.TestCase):
             for f in ("id", "name", "handle", "niche", "followers", "offer", "tier", "status", "gap", "hook", "notes", "date"):
                 self.assertIn(f, lead)
             self.assertEqual(lead["status"], "identified")
-            self.assertEqual(lead["niche"], "Futures Trading")
+            self.assertEqual(lead["niche"], "Trading")
+            self.assertIn("location: US", lead["notes"])
             self.assertIn("booking calendar", lead["notes"])
             self.assertGreater(r.qualifier.usd, 0)
             path = runner.export(r.leads, d / "out")
@@ -212,13 +243,42 @@ class EndToEndTests(unittest.TestCase):
             self.assertEqual(client.beta.messages.parse.call_count, 1)   # stopped after first 401
             self.assertFalse(r.state.seen("yt:GOOD"))                      # retried next run
 
+    def _cand(self):
+        return youtube.build_candidate(channel("A", 8000, "mentor"), videos([3000] * 10), CFG, NOW)[0]
+
+    def test_rules_block_faceless_and_out_of_market(self):
+        for kw, expect in ((dict(face=False), "no face"), (dict(location="Ukraine (Kyiv mentioned)"), "location"),
+                           (dict(location="India (Hindi titles)"), "location")):
+            v = Qualifier(CFG, client=fake_claude(**kw)).judge(self._cand())
+            self.assertFalse(v.qualified, kw)
+            self.assertIn(expect, v.reason)
+        v = Qualifier(CFG, client=fake_claude(location="unknown")).judge(self._cand())
+        self.assertTrue(v.qualified)
+
+    def test_retries_without_images_on_bad_image(self):
+        import anthropic
+        client = fake_claude()
+        ok = client.beta.messages.parse.return_value
+        bad = anthropic.BadRequestError("could not fetch image", response=mock.MagicMock(status_code=400, headers={}), body=None)
+        client.beta.messages.parse.side_effect = [bad, ok]
+        v = Qualifier(CFG, client=client).judge(self._cand())
+        self.assertTrue(v.qualified)
+        first, second = [c.kwargs["messages"][0]["content"] for c in client.beta.messages.parse.call_args_list]
+        self.assertEqual(first[0]["type"], "image")
+        self.assertTrue(all(b["type"] == "text" for b in second))
+
+    def test_queries_interleave_niches(self):
+        qs = runner.all_queries(CFG)
+        self.assertEqual([n for n, _ in qs[:5]], list(CFG["niches"]))
+
     def test_claude_call_shape(self):
         client = fake_claude()
         Qualifier(CFG, client=client).judge(
             youtube.build_candidate(channel("A", 8000, "mentor"), videos([3000] * 10), CFG, NOW)[0])
         kw = client.beta.messages.parse.call_args.kwargs
         self.assertEqual(kw["model"], CFG["claude"]["model"])
-        self.assertIs(kw["output_format"], Qualification)
+        self.assertEqual(kw["output_format"].__name__, "Qualification")
+        self.assertEqual(kw["messages"][0]["content"][0]["type"], "image")
         self.assertEqual(kw["output_config"], {"effort": "low"})
 
 
