@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 from typing import Literal
 
 import anthropic
@@ -75,7 +76,8 @@ def _payload(c: Candidate) -> str:
 class Qualifier:
     def __init__(self, cfg: dict, client: anthropic.Anthropic | None = None):
         self.cfg = cfg
-        self.client = client or anthropic.Anthropic()
+        self.client = client or anthropic.Anthropic(api_key=(os.environ.get("ANTHROPIC_API_KEY") or "").strip() or None)
+        self.disabled = False   # set on a bad key so we stop calling at once
         self.calls = 0
         self.usd = 0.0
         self.system = SYSTEM.format(icp=cfg["icp"]["description"].strip())
@@ -99,6 +101,11 @@ class Qualifier:
                 betas=["server-side-fallback-2026-07-01"],
                 fallbacks="default",
             )
+        except (anthropic.AuthenticationError, anthropic.PermissionDeniedError) as e:
+            log.error("Claude rejected the API key (%s) — stopping Claude calls for this run. "
+                      "Check the ANTHROPIC_API_KEY secret and your Anthropic billing.", e.status_code)
+            self.disabled = True
+            return None
         except anthropic.RateLimitError as e:
             log.warning("Claude rate limited on %s: %s", c.handle, e)
             return None
