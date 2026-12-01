@@ -6,6 +6,7 @@ video batch ≈ 4,200 units — well inside the free quota.
 from __future__ import annotations
 
 import logging
+import time
 from datetime import datetime, timedelta, timezone
 from typing import Iterator
 
@@ -26,17 +27,26 @@ class QuotaExceeded(RuntimeError):
 
 
 class YouTube:
-    def __init__(self, api_key: str, session: requests.Session | None = None):
+    def __init__(self, api_key: str, session: requests.Session | None = None,
+                 order: str = "viewCount", pause: float = 1.0):
         self.key = api_key
+        self.order = order      # viewCount surfaces channels that actually get views
+        self.pause = pause      # seconds between searches; YouTube 429s on bursts
         self.http = session or requests.Session()
         self.units = 0
 
     def _get(self, path: str, cost: int, **params) -> dict:
         params["key"] = self.key
-        r = self.http.get(f"{API}/{path}", params=params, timeout=30)
-        self.units += cost
-        if r.status_code == 403 and "quota" in r.text.lower():
-            raise QuotaExceeded("YouTube daily quota used up — the rest runs tomorrow.")
+        for wait in (10, 30, 60, None):
+            r = self.http.get(f"{API}/{path}", params=params, timeout=30)
+            self.units += cost
+            if r.status_code == 403 and "quota" in r.text.lower():
+                raise QuotaExceeded("YouTube daily quota used up — the rest runs tomorrow.")
+            if r.status_code == 429 and wait:
+                log.info("YouTube rate limit — waiting %ds", wait)
+                time.sleep(wait)
+                continue
+            break
         r.raise_for_status()
         return r.json()
 
@@ -44,10 +54,12 @@ class YouTube:
     def search_channels(self, query: str, published_after: datetime) -> list[str]:
         """Channel ids that uploaded a matching video recently."""
         data = self._get(
-            "search", 100, part="snippet", type="video", q=query, order="date",
+            "search", 100, part="snippet", type="video", q=query, order=self.order,
             maxResults=50, relevanceLanguage="en",
             publishedAfter=published_after.strftime("%Y-%m-%dT%H:%M:%SZ"),
         )
+        if self.pause:
+            time.sleep(self.pause)
         ids = []
         for it in data.get("items", []):
             cid = it.get("snippet", {}).get("channelId")

@@ -11,20 +11,24 @@ icp:
   description: >
     A creator who is personally the face and the name of their brand (on
     camera, not a faceless/voice-only or company-branded channel) and who SELLS
-    their own paid program: mentorship, coaching, course, mastermind,
-    accelerator or paid community, in one of the niches below. Based in and
-    selling to the US, UK, Canada, Australia, Ireland or New Zealand.
-    Actively posting.
+    their own HIGH-TICKET coaching or mentorship (roughly $1,000+: 1-on-1,
+    group coaching, mastermind, done-with-you program), shows proof (client
+    results, testimonials, member or deal numbers), in one of the niches
+    below. Based in and selling to the US, UK, Canada, Ireland or New Zealand
+    (NOT Australia). Actively posting.
+    Ideal example: a US business-acquisition coach selling 1-on-1 coaching
+    with daily live calls and deal reviews, showing "186+ clients, $101M+
+    closed", 18K subscribers.
   require_english: true
   active_within_days: 30          # must have posted in the last N days
 
   # ISO country codes. YouTube channels that state another country are dropped
   # before Claude; for the rest Claude judges location from the content.
-  allowed_countries: [US, GB, CA, AU, IE, NZ]
+  allowed_countries: [US, GB, CA, IE, NZ]   # no Australia
 
   youtube:
     min_subscribers: 1000
-    max_subscribers: 20000
+    max_subscribers: 50000
     min_typical_views: 2000       # per video, see views_metric
     views_metric: median          # median (robust to one viral video) | mean
     videos_sampled: 10            # last N uploads used for the views calc
@@ -194,9 +198,20 @@ out_of_market_signals:
   - pakistan
   - india
   - philippines
+  - australia
+  - australian
+  - aussie
+  - sydney
+  - melbourne
+  - brisbane
+  - aud
 
 youtube:
   max_searches_per_run: 60
+  # viewCount = most-viewed videos of the last 30 days → channels in the 1K–20K
+  # range that actually get views. "date" (newest first) mostly returns channels
+  # under 1K subs: 84% of results in run #4.
+  search_order: viewCount
 
 instagram:
   enabled: true                 # auto-skipped while no APIFY_TOKEN secret exists

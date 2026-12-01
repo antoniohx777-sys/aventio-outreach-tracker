@@ -59,6 +59,8 @@ def to_tracker(c: Candidate, v: Verdict) -> dict:
     if c.funnel_signals:
         stats.append("funnel seen: " + ", ".join(c.funnel_signals))
     stats.append(f"location: {v.location}")
+    if v.proof:
+        stats.append(f"proof: {v.proof}")
     stats.append(f"AI confidence {v.confidence} — {v.reason}")
     links = {
         "youtube": c.url if c.platform == "youtube" else (c.youtube_url or ""),
@@ -159,7 +161,7 @@ class Run:
         if not key:
             log.warning("YOUTUBE_API_KEY not set — skipping YouTube")
             return
-        yt = youtube.YouTube(key, self.http)
+        yt = youtube.YouTube(key, self.http, order=self.cfg["youtube"].get("search_order", "viewCount"))
         queries = self.state.rotate("yt_query_cursor", all_queries(self.cfg),
                                     self.cfg["youtube"]["max_searches_per_run"])
         try:
