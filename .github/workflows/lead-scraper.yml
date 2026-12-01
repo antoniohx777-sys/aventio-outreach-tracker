@@ -2,7 +2,7 @@ name: Lead scraper
 
 on:
   schedule:
-    - cron: "17 5 * * 1-5"   # Mon–Fri 05:17 UTC → fresh leads every weekday morning
+    - cron: "17 9 * * 1-5"   # Mon–Fri 09:17 UTC, just after YouTube's daily quota resets (00:00 Pacific)
   workflow_dispatch:
     inputs:
       no_instagram:
