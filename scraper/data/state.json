@@ -1,0 +1,11 @@
+{
+ "ig_hashtag_cursor": 0,
+ "seen": {},
+ "spend": {
+  "2026-12": {
+   "apify": 0.0,
+   "claude": 0.0
+  }
+ },
+ "yt_query_cursor": 0
+}
