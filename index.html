@@ -109,6 +109,33 @@
 
   .btn-add:hover { background: #fb923c; }
 
+  .btn-import {
+    background: transparent;
+    color: var(--orange);
+    border: 1px solid var(--orange-border);
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+
+  .btn-import:hover { background: var(--orange-glow); }
+
+  .link-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .link-row a {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--orange);
+    border: 1px solid var(--orange-border);
+    border-radius: 4px;
+    padding: 4px 10px;
+    text-decoration: none;
+  }
+  .link-row a:hover { background: var(--orange-glow); }
+
   /* MAIN LAYOUT */
   .main { padding: 28px 32px; }
 
@@ -693,6 +720,8 @@
     font-size: 13px;
     color: var(--text-2);
     line-height: 1.5;
+    white-space: pre-wrap;
+    word-break: break-word;
     min-height: 60px;
   }
 
@@ -814,6 +843,8 @@
   </div>
   <div class="header-right">
     <span class="month-badge" id="current-month-badge">JUNE 2026</span>
+    <button class="btn-import" onclick="document.getElementById('import-file').click()" title="Import a leads-*.json file from the scraper">⇪ Import Leads</button>
+    <input type="file" id="import-file" accept=".json,application/json" multiple style="display:none" onchange="importLeads(this.files); this.value=''">
     <button class="btn-add" onclick="openAddModal()">+ Add Prospect</button>
   </div>
 </header>
@@ -1024,6 +1055,10 @@
       <div class="drawer-section-title">Loom Personalization Hook</div>
       <div class="gap-box" id="d-hook">—</div>
     </div>
+    <div class="drawer-section" id="d-links-section" style="display:none">
+      <div class="drawer-section-title">Links</div>
+      <div class="link-row" id="d-links"></div>
+    </div>
     <div class="drawer-section">
       <div class="drawer-section-title">Notes</div>
       <div class="notes-box" id="d-notes">—</div>
@@ -1082,6 +1117,43 @@ function save() {
   localStorage.setItem('aventio-prospects', JSON.stringify(prospects));
 }
 
+function esc(v) {
+  return String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+const leadKey = p => `${(p.source || '').toLowerCase()}|${(p.handle || p.name || '').toLowerCase()}`;
+
+async function importLeads(files) {
+  let added = 0, dupes = 0, bad = 0;
+  const have = new Set(prospects.map(leadKey));
+  for (const file of files) {
+    let rows;
+    try { rows = JSON.parse(await file.text()); } catch (e) { bad++; continue; }
+    if (!Array.isArray(rows)) { bad++; continue; }
+    for (const r of rows) {
+      if (!r || typeof r !== 'object' || !r.name) continue;
+      const p = {
+        id: genId(),
+        name: String(r.name), handle: String(r.handle || ''), niche: String(r.niche || ''),
+        followers: String(r.followers || ''), offer: String(r.offer || ''), price: String(r.price || ''),
+        tier: ['1','2','3'].includes(String(r.tier)) ? String(r.tier) : '2',
+        status: STAGES.includes(r.status) ? r.status : 'identified',
+        gap: String(r.gap || ''), hook: String(r.hook || ''), notes: String(r.notes || ''),
+        date: String(r.date || new Date().toLocaleDateString('en-GB', {day:'2-digit', month:'short', year:'numeric'})),
+        source: String(r.source || ''), links: (r.links && typeof r.links === 'object') ? r.links : {},
+        confidence: r.confidence
+      };
+      if (have.has(leadKey(p))) { dupes++; continue; }
+      have.add(leadKey(p));
+      prospects.unshift(p);
+      added++;
+    }
+  }
+  save();
+  renderTable();
+  alert(`Imported ${added} new lead${added === 1 ? '' : 's'}` + (dupes ? ` · ${dupes} already in tracker` : '') + (bad ? ` · ${bad} file(s) unreadable` : ''));
+}
+
 function genId() {
   return Date.now().toString(36) + Math.random().toString(36).substr(2);
 }
@@ -1131,23 +1203,23 @@ function renderTable() {
 
   empty.style.display = 'none';
   tbody.innerHTML = filtered.map(p => `
-    <tr onclick="openDrawer('${p.id}')">
+    <tr onclick="openDrawer('${esc(p.id)}')">
       <td>
-        <div class="prospect-name">${p.name || '—'}</div>
-        <div class="prospect-handle">${p.handle || ''}</div>
+        <div class="prospect-name">${esc(p.name) || '—'}</div>
+        <div class="prospect-handle">${esc(p.handle)}</div>
       </td>
-      <td style="color:var(--text-2); font-size:13px;">${p.niche || '—'}</td>
-      <td class="followers-cell">${p.followers || '—'}</td>
+      <td style="color:var(--text-2); font-size:13px;">${esc(p.niche) || '—'}</td>
+      <td class="followers-cell">${esc(p.followers) || '—'}</td>
       <td>
-        <div class="offer-cell">${p.offer || '—'}</div>
-        <div style="font-family:var(--font-mono); font-size:11px; color:var(--orange); margin-top:2px;">${p.price || ''}</div>
+        <div class="offer-cell">${esc(p.offer) || '—'}</div>
+        <div style="font-family:var(--font-mono); font-size:11px; color:var(--orange); margin-top:2px;">${esc(p.price)}</div>
       </td>
-      <td><span class="tier-${p.tier || 2}">T${p.tier || 2}</span></td>
+      <td><span class="tier-${esc(p.tier || 2)}">T${esc(p.tier || 2)}</span></td>
       <td>${badgeHTML(p.status || 'identified')}</td>
-      <td class="gap-cell" style="max-width:180px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${p.gap || '—'}</td>
-      <td class="date-cell">${p.date || '—'}</td>
+      <td class="gap-cell" style="max-width:180px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${esc(p.gap) || '—'}</td>
+      <td class="date-cell">${esc(p.date) || '—'}</td>
       <td onclick="event.stopPropagation()">
-        <button class="action-btn-orange" onclick="quickStatus('${p.id}')">Advance →</button>
+        <button class="action-btn-orange" onclick="quickStatus('${esc(p.id)}')">Advance →</button>
       </td>
     </tr>
   `).join('');
@@ -1261,6 +1333,10 @@ function openDrawer(id) {
   document.getElementById('d-gap').textContent = p.gap || 'Not specified';
   document.getElementById('d-hook').textContent = p.hook || 'Not specified';
   document.getElementById('d-notes').textContent = p.notes || '—';
+  const links = Object.entries(p.links || {}).filter(([, u]) => /^https:\/\//i.test(u || ''));
+  document.getElementById('d-links-section').style.display = links.length ? '' : 'none';
+  document.getElementById('d-links').innerHTML = links
+    .map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(k)} ↗</a>`).join('');
   document.getElementById('d-status-select').value = p.status || 'identified';
   document.getElementById('d-badge-wrap').innerHTML = badgeHTML(p.status || 'identified');
 

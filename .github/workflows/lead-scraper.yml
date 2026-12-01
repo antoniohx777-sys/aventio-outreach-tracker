@@ -1,0 +1,52 @@
+name: Lead scraper
+
+on:
+  schedule:
+    - cron: "17 5 * * 1-5"   # Mon–Fri 05:17 UTC → fresh leads every weekday morning
+  workflow_dispatch:
+    inputs:
+      no_instagram:
+        description: "YouTube only (skip paid Instagram scraping)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lead-scraper
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+
+      - run: pip install -r scraper/requirements.txt
+
+      - name: Tests
+        run: python -m unittest discover -s scraper/tests
+
+      - name: Find + qualify leads
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scraper/run.py ${{ inputs.no_instagram && '--no-instagram' || '' }}
+
+      - name: Save leads + state to the repo
+        if: always()
+        run: |
+          git config user.name "lead-scraper-bot"
+          git config user.email "lead-scraper-bot@users.noreply.github.com"
+          git add scraper/output scraper/data
+          git diff --cached --quiet || git commit -m "leads: $(date -u +%F)"
+          git push

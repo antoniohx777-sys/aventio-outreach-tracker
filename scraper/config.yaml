@@ -1,0 +1,154 @@
+# ─────────────────────────────────────────────────────────────
+#  Aventio lead scraper — ICP + budget config
+#  Edit numbers here; no code changes needed.
+# ─────────────────────────────────────────────────────────────
+
+# How many QUALIFIED leads to aim for per run. The run stops early once hit.
+# 4/day × 5 days ≈ 20/week → enough for 10–20 Looms after your own review.
+target_qualified_per_run: 4
+
+icp:
+  description: >
+    Independent trader who SELLS a trading mentorship / coaching program /
+    paid community (forex, futures, indices, crypto, options, stocks).
+    Must be the operator themself (a person, not a media brand, broker,
+    prop firm, signal-bot reseller or news channel). Actively posting.
+  require_english: true
+  active_within_days: 30          # must have posted in the last N days
+
+  youtube:
+    min_subscribers: 1000
+    max_subscribers: 20000
+    min_typical_views: 2000       # per video, see views_metric
+    views_metric: median          # median (robust to one viral video) | mean
+    videos_sampled: 10            # last N uploads used for the views calc
+    ignore_videos_newer_than_days: 2   # fresh uploads haven't got their views yet
+
+  instagram:
+    min_followers: 15000
+    max_followers: 60000
+    min_typical_reel_views: 2000
+    min_reels_sampled: 3          # need at least this many reels to judge views
+
+  # Claude's confidence (0-100) needed to call a lead qualified.
+  min_confidence: 75
+
+# Words that suggest they sell a program. A lead needs >= 1 hit (bio / channel
+# description / recent titles / link-in-bio page) before Claude ever sees it.
+offer_keywords:
+  - mentorship
+  - mentoring
+  - mentor
+  - coaching
+  - "1on1"
+  - "1:1"
+  - one on one
+  - program
+  - academy
+  - course
+  - masterclass
+  - community
+  - inner circle
+  - apply
+  - application
+  - book a call
+  - discord
+  - whop.com
+  - skool.com
+  - stan.store
+  - calendly
+  - kajabi
+  - teachable
+  - linktr.ee
+  - beacons.ai
+  - launchpass
+
+# Hard rejects — any of these in the name/bio and the lead is dropped.
+negative_keywords:
+  - news
+  - official
+  - broker
+  - exchange
+  - prop firm
+  - propfirm
+  - bot
+  - ea for sale
+  - expert advisor
+  - casino
+  - betting
+  - giveaway
+  - airdrop
+  - "investing.com"
+  - "bloomberg"
+  - "tradingview"
+
+youtube:
+  # Queries are rotated across runs (state remembers where it stopped).
+  # Each query costs 100 of your 10,000 free daily API units.
+  max_searches_per_run: 40
+  queries:
+    - forex mentorship
+    - trading mentorship
+    - forex mentor results
+    - futures trading mentorship
+    - ict trading mentorship
+    - smart money concepts mentorship
+    - how I became a funded trader
+    - passed prop firm challenge
+    - day trading mentor
+    - nasdaq futures day trading
+    - gold scalping strategy
+    - forex trading journey
+    - trading student results
+    - my trading students
+    - full time trader day in the life
+    - funded trader payout
+    - crypto trading mentorship
+    - options trading mentor
+    - forex trading strategy that works
+    - trading psychology mentor
+    - supply and demand trading strategy
+    - nq futures strategy
+    - es futures scalping
+    - forex live trading session
+
+instagram:
+  enabled: true
+  # Apify actors (pay per result). Change only if you know what you're doing.
+  hashtag_actor: apify~instagram-hashtag-scraper
+  profile_actor: apify~instagram-profile-scraper
+  posts_per_hashtag: 40
+  max_profiles_per_run: 60
+  hashtags:
+    - forexmentor
+    - tradingmentor
+    - tradingmentorship
+    - forexmentorship
+    - forextrader
+    - futurestrading
+    - daytrader
+    - fundedtrader
+    - propfirm
+    - smartmoneyconcepts
+    - ictconcepts
+    - forexlifestyle
+    - tradingcoach
+    - nasdaqtrader
+    - goldtrader
+
+claude:
+  model: claude-opus-5-5
+  effort: low                   # low is plenty for a classification task
+  max_llm_calls_per_run: 25     # hard cap per run
+
+# Hard monthly budget guard (USD). The run refuses to spend past these.
+budget:
+  monthly_claude_usd: 15
+  monthly_apify_usd: 25
+  # Rough Apify cost per result, used for the guard. Check your Apify
+  # console for the real rate and update if different.
+  apify_usd_per_hashtag_post: 0.0023
+  apify_usd_per_profile: 0.0023
+  # Claude pricing per 1M tokens for the model above.
+  claude_input_usd_per_mtok: 4.0
+  claude_output_usd_per_mtok: 20.0
