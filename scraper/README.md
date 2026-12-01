@@ -1,6 +1,7 @@
 # Aventio Lead Scraper
 
-Finds trading-mentorship operators on **YouTube + Instagram** who match the ICP,
+Finds personally-branded creators selling their own program in **trading, investing,
+real estate, buying businesses and online business**, on **YouTube + Instagram**, who match the ICP,
 checks their funnel, and hands you **only qualified leads**, each with a funnel
 gap and a Loom opener already written. Runs by itself every weekday morning.
 
@@ -19,7 +20,11 @@ IG hashtags (Apify) ───────┘   (never repeats)      └─► op
 | Audience | 1K – 20K subs | 15K – 60K followers |
 | Active | posted in the last 30 days | posted in the last 30 days |
 | Views | **median** ≥ 2,000 over last 10 long-form videos | median ≥ 2,000 over recent reels |
-| Offer | sells a mentorship / coaching / paid community | same |
+| Offer | sells their OWN mentorship / coaching / course / paid community (not affiliate-only) | same |
+| Person | their face is on camera (Claude checks profile picture + thumbnails); no faceless or company brands | same |
+| Market | US, UK, CA, AU, IE, NZ (stated country, ₹/Hindi/etc. signals, and Claude's location read) | same |
+
+Niches and their search phrases live under `niches:` in `config.yaml`. Add a niche by adding a block there.
 
 The median is used instead of the average so one viral video can't sneak a dead
 channel through. Set `views_metric: mean` if you want the plain average.
@@ -30,9 +35,9 @@ channel through. Set `views_metric: mean` if you want the plain average.
 |---|---|
 | YouTube Data API | **free** (≈4,200 of 10,000 daily units per run) |
 | GitHub Actions (scheduler) | **free** (≈5 min/run, ~110 min/month of the 2,000 free) |
-| Claude qualification | ~$0.02 per creator judged, max 25/run → **≈ $10–13/mo**, capped at $15 |
-| Apify (Instagram) | ~120 hashtag posts + ≤60 profiles per run → **≈ $8–10/mo**, capped at $25 |
-| **Total** | **≈ €20–25/mo, never above ~€37** |
+| Claude qualification | ~$0.015–0.02 per creator judged (incl. thumbnails), max 60/run → **≈ $15–25/mo**, capped at $30 |
+| Apify (Instagram, optional) | ~120 hashtag posts + ≤60 profiles per run → **≈ $8–10/mo**, capped at $15 |
+| **Total** | **≈ €15–25/mo YouTube-only, never above ~€42 with Instagram** |
 
 The run checks the month's spend before each paid call and stops at the cap.
 Spend is logged in `data/state.json`. Apify's per-result price is in the config as
