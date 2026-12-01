@@ -27,6 +27,11 @@ NOW = datetime(2026, 12, 1, 12, tzinfo=timezone.utc)
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text())
 Qualification = build_qualification(list(CFG["niches"]))
 
+# Qualifier downloads thumbnails itself; serve a fake JPEG for every image URL.
+import leadgen.qualify as qualify_mod  # noqa: E402
+_IMG = SimpleNamespace(status_code=200, headers={"content-type": "image/jpeg"}, content=b"\xff\xd8" + b"0" * 2000)
+qualify_mod.requests.Session = lambda: SimpleNamespace(get=lambda *a, **k: _IMG)
+
 
 def iso(days_ago: float) -> str:
     return (NOW - timedelta(days=days_ago)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -175,9 +180,10 @@ class FakeHTTP:
         return self._resp({}, text="<html><h1>Apply for mentorship</h1><a href=\"https://calendly.com/joe\">Book a call</a></html>")
 
 
-def fake_claude(qualified=True, face=True, location="US (mentions NYC open)"):
+def fake_claude(qualified=True, face=True, location="US (mentions NYC open)", offer_type="coaching_or_mentorship",
+                ticket="high", proof="212 students funded, testimonials page"):
     q = Qualification(qualified=qualified, confidence=88, niche="Trading", offer="Joe's Futures Mentorship",
-                      face_visible=face, location=location,
+                      face_visible=face, location=location, offer_type=offer_type, ticket=ticket, proof=proof,
                       price="", tier=1, gap="Application page with no VSL", hook="Saw your NQ breakdown video",
                       reason="sells a 1:1 futures mentorship")
     resp = SimpleNamespace(parsed_output=q, stop_reason="end_turn",
@@ -214,6 +220,7 @@ class EndToEndTests(unittest.TestCase):
             self.assertEqual(lead["status"], "identified")
             self.assertEqual(lead["niche"], "Trading")
             self.assertIn("location: US", lead["notes"])
+            self.assertIn("proof: 212 students funded", lead["notes"])
             self.assertIn("booking calendar", lead["notes"])
             self.assertGreater(r.qualifier.usd, 0)
             path = runner.export(r.leads, d / "out")
@@ -249,7 +256,12 @@ class EndToEndTests(unittest.TestCase):
 
     def test_rules_block_faceless_and_out_of_market(self):
         for kw, expect in ((dict(face=False), "no face"), (dict(location="Ukraine (Kyiv mentioned)"), "location"),
-                           (dict(location="India (Hindi titles)"), "location")):
+                           (dict(location="India (Hindi titles)"), "location"),
+                           (dict(location="Australia (Sydney)"), "location"),
+                           (dict(offer_type="community_membership"), "community_membership"),
+                           (dict(offer_type="partnership_jv"), "partnership_jv"),
+                           (dict(ticket="low"), "low-ticket"), (dict(ticket="unknown"), "unknown-ticket"),
+                           (dict(proof=""), "no proof")):
             v = Qualifier(CFG, client=fake_claude(**kw)).judge(self._cand())
             self.assertFalse(v.qualified, kw)
             self.assertIn(expect, v.reason)
@@ -292,7 +304,9 @@ class EndToEndTests(unittest.TestCase):
         kw = client.beta.messages.parse.call_args.kwargs
         self.assertEqual(kw["model"], CFG["claude"]["model"])
         self.assertEqual(kw["output_format"].__name__, "Qualification")
-        self.assertEqual(kw["messages"][0]["content"][0]["type"], "image")
+        img = kw["messages"][0]["content"][0]
+        self.assertEqual(img["type"], "image")
+        self.assertEqual(img["source"]["type"], "base64")
         self.assertEqual(kw["output_config"], {"effort": "low"})
 
 

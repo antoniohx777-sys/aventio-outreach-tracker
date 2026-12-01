@@ -46,3 +46,6 @@ class Verdict:
     reason: str
     location: str = "unknown"
     face_visible: bool = True
+    proof: str = ""
+    ticket: str = "unknown"
+    offer_type: str = ""

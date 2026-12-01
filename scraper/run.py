@@ -59,6 +59,8 @@ def to_tracker(c: Candidate, v: Verdict) -> dict:
     if c.funnel_signals:
         stats.append("funnel seen: " + ", ".join(c.funnel_signals))
     stats.append(f"location: {v.location}")
+    if v.proof:
+        stats.append(f"proof: {v.proof}")
     stats.append(f"AI confidence {v.confidence} — {v.reason}")
     links = {
         "youtube": c.url if c.platform == "youtube" else (c.youtube_url or ""),
