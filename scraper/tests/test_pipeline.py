@@ -201,6 +201,7 @@ class EndToEndTests(unittest.TestCase):
             r.leads, r.judged, r.stats = [], set(), {"looked_at": 0, "passed_numbers": 0, "sent_to_claude": 0, "qualified": 0}
             r.qualifier = Qualifier(cfg, client=fake_claude())
             with mock.patch.dict("os.environ", {"YOUTUBE_API_KEY": "x"}), \
+                    mock.patch.object(youtube.time, "sleep"), \
                     mock.patch.object(youtube, "datetime", wraps=datetime) as dt:
                 dt.now.return_value = NOW
                 r.run_youtube([])
@@ -221,7 +222,7 @@ class EndToEndTests(unittest.TestCase):
             # second run: nobody is re-judged
             r.leads, r.judged = [], set()
             calls = r.qualifier.calls
-            with mock.patch.dict("os.environ", {"YOUTUBE_API_KEY": "x"}):
+            with mock.patch.dict("os.environ", {"YOUTUBE_API_KEY": "x"}), mock.patch.object(youtube.time, "sleep"):
                 r.run_youtube([])
             self.assertEqual(r.qualifier.calls, calls)
 
@@ -238,7 +239,7 @@ class EndToEndTests(unittest.TestCase):
             r.leads, r.judged = [], set()
             r.stats = {"looked_at": 0, "passed_numbers": 0, "sent_to_claude": 0, "qualified": 0}
             r.qualifier = Qualifier(CFG, client=client)
-            with mock.patch.dict("os.environ", {"YOUTUBE_API_KEY": "x"}):
+            with mock.patch.dict("os.environ", {"YOUTUBE_API_KEY": "x"}), mock.patch.object(youtube.time, "sleep"):
                 r.run_youtube([])
             self.assertEqual(client.beta.messages.parse.call_count, 1)   # stopped after first 401
             self.assertFalse(r.state.seen("yt:GOOD"))                      # retried next run
@@ -266,6 +267,19 @@ class EndToEndTests(unittest.TestCase):
         first, second = [c.kwargs["messages"][0]["content"] for c in client.beta.messages.parse.call_args_list]
         self.assertEqual(first[0]["type"], "image")
         self.assertTrue(all(b["type"] == "text" for b in second))
+
+    def test_youtube_retries_429(self):
+        ok = SimpleNamespace(status_code=200, text="{}", json=lambda: {"items": [{"snippet": {"channelId": "C1"}}]},
+                             raise_for_status=lambda: None)
+        busy = SimpleNamespace(status_code=429, text="rateLimitExceeded", json=lambda: {}, raise_for_status=lambda: None)
+        http = mock.MagicMock()
+        http.get.side_effect = [busy, ok]
+        yt = youtube.YouTube("k", http)
+        with mock.patch.object(youtube.time, "sleep") as sl:
+            self.assertEqual(yt.search_channels("q", NOW), ["C1"])
+        self.assertEqual(http.get.call_count, 2)
+        self.assertEqual(http.get.call_args.kwargs["params"]["order"], "viewCount")
+        sl.assert_any_call(10)
 
     def test_queries_interleave_niches(self):
         qs = runner.all_queries(CFG)

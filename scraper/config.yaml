@@ -197,6 +197,10 @@ out_of_market_signals:
 
 youtube:
   max_searches_per_run: 60
+  # viewCount = most-viewed videos of the last 30 days → channels in the 1K–20K
+  # range that actually get views. "date" (newest first) mostly returns channels
+  # under 1K subs: 84% of results in run #4.
+  search_order: viewCount
 
 instagram:
   enabled: true                 # auto-skipped while no APIFY_TOKEN secret exists
