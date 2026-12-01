@@ -26,6 +26,10 @@ class QuotaExceeded(RuntimeError):
     pass
 
 
+class RateLimited(RuntimeError):
+    pass
+
+
 class YouTube:
     def __init__(self, api_key: str, session: requests.Session | None = None,
                  order: str = "viewCount", pause: float = 1.0):
@@ -37,7 +41,7 @@ class YouTube:
 
     def _get(self, path: str, cost: int, **params) -> dict:
         params["key"] = self.key
-        for wait in (10, 30, 60, None):
+        for wait in (5, 15, None):
             r = self.http.get(f"{API}/{path}", params=params, timeout=30)
             self.units += cost
             if r.status_code == 403 and "quota" in r.text.lower():
@@ -47,6 +51,8 @@ class YouTube:
                 time.sleep(wait)
                 continue
             break
+        if r.status_code == 429:
+            raise RateLimited(f"YouTube still rate-limiting {path}")
         r.raise_for_status()
         return r.json()
 
@@ -179,15 +185,22 @@ def discover(yt: YouTube, queries: list, cfg: dict, is_seen, now: datetime | Non
     now = now or datetime.now(timezone.utc)
     after = now - timedelta(days=cfg["icp"]["active_within_days"])
     ycfg = cfg["icp"]["youtube"]
+    limited = 0
     for item in queries:
         niche, q = item if isinstance(item, (list, tuple)) else (None, item)
         try:
             ids = [c for c in yt.search_channels(q, after) if not is_seen(f"yt:{c}")]
         except QuotaExceeded:
             raise
+        except RateLimited:
+            limited += 1
+            if limited >= 3:
+                raise QuotaExceeded("YouTube keeps rate-limiting (3 searches in a row) — stopping YouTube for this run.")
+            continue
         except requests.RequestException as e:
             log.warning("search %r failed: %s", q, e)
             continue
+        limited = 0
         log.info("yt search %-38r -> %d new channels", q, len(ids))
         for ch in yt.channels(ids):
             key = f"yt:{ch['id']}"
@@ -204,7 +217,7 @@ def discover(yt: YouTube, queries: list, cfg: dict, is_seen, now: datetime | Non
                 vids = yt.recent_videos(uploads, ycfg["videos_sampled"] + 5) if uploads else []
             except QuotaExceeded:
                 raise
-            except requests.RequestException as e:
+            except (RateLimited, requests.RequestException) as e:
                 log.warning("videos for %s failed: %s", key, e)
                 continue
             cand, reason = build_candidate(ch, vids, cfg, now)

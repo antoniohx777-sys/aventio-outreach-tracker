@@ -204,6 +204,7 @@ class EndToEndTests(unittest.TestCase):
             r = runner.Run.__new__(runner.Run)
             r.cfg, r.state, r.dry = cfg, state, False
             r.http = FakeHTTP()
+            r.deadline, r.timed_out = float("inf"), False
             r.leads, r.judged, r.stats = [], set(), {"looked_at": 0, "passed_numbers": 0, "sent_to_claude": 0, "qualified": 0}
             r.qualifier = Qualifier(cfg, client=fake_claude())
             with mock.patch.dict("os.environ", {"YOUTUBE_API_KEY": "x"}), \
@@ -228,6 +229,7 @@ class EndToEndTests(unittest.TestCase):
             self.assertTrue((d / "out" / "all-leads.csv").read_text().startswith("date,name"))
             # second run: nobody is re-judged
             r.leads, r.judged = [], set()
+            r.deadline, r.timed_out = float("inf"), False
             calls = r.qualifier.calls
             with mock.patch.dict("os.environ", {"YOUTUBE_API_KEY": "x"}), mock.patch.object(youtube.time, "sleep"):
                 r.run_youtube([])
@@ -244,6 +246,7 @@ class EndToEndTests(unittest.TestCase):
             r.cfg, r.state, r.dry = CFG, State(Path(d) / "s.json"), False
             r.http = FakeHTTP()
             r.leads, r.judged = [], set()
+            r.deadline, r.timed_out = float("inf"), False
             r.stats = {"looked_at": 0, "passed_numbers": 0, "sent_to_claude": 0, "qualified": 0}
             r.qualifier = Qualifier(CFG, client=client)
             with mock.patch.dict("os.environ", {"YOUTUBE_API_KEY": "x"}), mock.patch.object(youtube.time, "sleep"):
@@ -291,7 +294,24 @@ class EndToEndTests(unittest.TestCase):
             self.assertEqual(yt.search_channels("q", NOW), ["C1"])
         self.assertEqual(http.get.call_count, 2)
         self.assertEqual(http.get.call_args.kwargs["params"]["order"], "viewCount")
-        sl.assert_any_call(10)
+        sl.assert_any_call(5)
+
+    def test_youtube_gives_up_after_repeated_429(self):
+        busy = SimpleNamespace(status_code=429, text="rateLimitExceeded", json=lambda: {}, raise_for_status=lambda: None)
+        http = mock.MagicMock()
+        http.get.return_value = busy
+        yt = youtube.YouTube("k", http)
+        with mock.patch.object(youtube.time, "sleep"):
+            with self.assertRaises(youtube.QuotaExceeded):
+                list(youtube.discover(yt, ["a", "b", "c", "d"], CFG, lambda k: False, now=NOW))
+        self.assertEqual(http.get.call_count, 9)   # 3 searches × 3 tries, then stop
+
+    def test_time_budget_stops_run(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = runner.Run(CFG, State(Path(d) / "s.json"), dry_run=True)
+            self.assertFalse(r.done)
+            r.deadline = 0
+            self.assertTrue(r.done)
 
     def test_queries_interleave_niches(self):
         qs = runner.all_queries(CFG)
